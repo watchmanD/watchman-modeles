@@ -1,0 +1,182 @@
+{
+  "mis_a_jour": "2026-11-27T12:52:59.513Z",
+  "total": 16,
+  "modeles": [
+    {
+      "id": "veillee-de-priere",
+      "nom": "Veillée de prière",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/veillee-de-priere/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "shekinah-duo",
+      "nom": "Shekinah — deux orateurs",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/shekinah-duo/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "seminaire-special",
+      "nom": "Séminaire spécial",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/seminaire-special/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "reveil-trio",
+      "nom": "Réveil — trois orateurs",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/reveil-trio/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "priez-avec-nous",
+      "nom": "Priez avec nous",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/priez-avec-nous/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "phrase-choc",
+      "nom": "Séminaire — phrase choc",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/phrase-choc/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "nuit-de-gloire",
+      "nom": "Nuit de gloire — groupe",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/nuit-de-gloire/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "jeunes-en-feu",
+      "nom": "Jeunes en feu",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/jeunes-en-feu/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "immersion-prophetique",
+      "nom": "Immersion prophétique",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/immersion-prophetique/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "heure-de-priere",
+      "nom": "Heure de prière",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/heure-de-priere/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "culte-impact",
+      "nom": "Culte d'impact",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/culte-impact/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "croisade-miracles",
+      "nom": "Croisade de miracles",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/croisade-miracles/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "conference-elite",
+      "nom": "Conférence — groupe d’orateurs",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/conference-elite/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "concert-louange",
+      "nom": "Concert de louange",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/concert-louange/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "adorons-ensemble",
+      "nom": "Adorons ensemble — clair",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/adorons-ensemble/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "action-de-grace",
+      "nom": "Action de grâce",
+      "ajoute": "2026-11-27",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/action-de-grace/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    }
+  ]
+}

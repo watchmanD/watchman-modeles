@@ -1,0 +1,256 @@
+{
+  "id": "croisade-miracles",
+  "nom": "Croisade de miracles",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-b",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "Arial-Black",
+    "Impact",
+    "BrushScriptMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "CONTACT"
+      ],
+      "fond2": [
+        "LUEUR_HAUT",
+        "VAGUE"
+      ],
+      "accent": [
+        "LUEUR_BAS",
+        "BANDE"
+      ],
+      "texte": [
+        "EGLISE",
+        "SURTITRE",
+        "TITRE"
+      ],
+      "accent2": [
+        "ORATEUR_1"
+      ],
+      "sur": [
+        "DATES",
+        "HEURE",
+        "SEPARATEUR",
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Soleil",
+        "fond": "#5a1d00",
+        "fond2": "#ffc400",
+        "accent": "#e4002b",
+        "accent2": "#fff5b8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      },
+      {
+        "nom": "Turquoise",
+        "fond": "#00303a",
+        "fond2": "#00e0c6",
+        "accent": "#ff3d7f",
+        "accent2": "#fff27a",
+        "texte": "#ffffff",
+        "texte2": "#d9fff9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Rouge braise",
+        "fond": "#3a0000",
+        "fond2": "#ff2d2d",
+        "accent": "#ffd000",
+        "accent2": "#ff8a00",
+        "texte": "#ffffff",
+        "texte2": "#ffe0d6",
+        "sur": "#2a0000"
+      },
+      {
+        "nom": "Bleu électrique",
+        "fond": "#03104d",
+        "fond2": "#18a0ff",
+        "accent": "#ff5a1f",
+        "accent2": "#00e5ff",
+        "texte": "#ffffff",
+        "texte2": "#d2ecff",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE PRÉSENTE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre",
+          "exemple": "GRANDE CROISADE DE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 16
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal (devant)",
+          "exemple": "MIRACLES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 81
+        }
+      ]
+    },
+    {
+      "titre": "Dates et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "DU 10 AU 14 JANVIER",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 23
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "CHAQUE JOUR · 15H",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 9
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "STADE DE QUARTIER BANGUI",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "ENTRÉE LIBRE · INFOS +236 00 00 00 00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "avec l’Évangéliste Paul NZAPA",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 20
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

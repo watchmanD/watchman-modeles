@@ -1,0 +1,297 @@
+{
+  "id": "heure-de-priere",
+  "nom": "Heure de prière",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-b",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Impact",
+    "Arial-Black"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "JOURS_LABEL",
+        "JOURS",
+        "HEURE",
+        "LIEN_LABEL",
+        "LIEN",
+        "BANDE"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent": [
+        "RUBAN",
+        "SURTITRE",
+        "TITRE_2"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "ORATEUR_1",
+        "CONTACT"
+      ],
+      "accent2": [
+        "CARTE"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      },
+      {
+        "nom": "Fuchsia",
+        "fond": "#6a0033",
+        "fond2": "#ff4f9a",
+        "accent": "#ffe066",
+        "accent2": "#ffd9ea",
+        "texte": "#ffffff",
+        "texte2": "#ffe0ee",
+        "sur": "#6a0033"
+      },
+      {
+        "nom": "Bleu électrique",
+        "fond": "#03104d",
+        "fond2": "#18a0ff",
+        "accent": "#ff5a1f",
+        "accent2": "#00e5ff",
+        "texte": "#ffffff",
+        "texte2": "#d2ecff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Flamme",
+        "fond": "#8a0b00",
+        "fond2": "#ff8a00",
+        "accent": "#ffd23f",
+        "accent2": "#ffe9c7",
+        "texte": "#ffffff",
+        "texte2": "#ffe2cf",
+        "sur": "#5a0d00"
+      },
+      {
+        "nom": "Vert vif",
+        "fond": "#002a1c",
+        "fond2": "#00d68f",
+        "accent": "#ff6b00",
+        "accent2": "#b4ff4c",
+        "texte": "#ffffff",
+        "texte2": "#d6ffe9",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre",
+          "exemple": "Chaque semaine",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 25
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (ligne 1)",
+          "exemple": "L’HEURE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 77
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Titre (ligne 2)",
+          "exemple": "DE PRIÈRE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 67
+        }
+      ]
+    },
+    {
+      "titre": "Jours et heure",
+      "champs": [
+        {
+          "id": "jours_label",
+          "type": "texte",
+          "calque": "JOURS_LABEL",
+          "cadre": "JOURS_LABEL_ZONE",
+          "libelle": "Titre du bloc",
+          "exemple": "QUAND ?",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "jours",
+          "type": "texte",
+          "calque": "JOURS",
+          "cadre": "JOURS_ZONE",
+          "libelle": "Jours",
+          "exemple": "TOUS LES MERCREDIS",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 14
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "18H – 20H",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 25
+        }
+      ]
+    },
+    {
+      "titre": "Diffusion et contact",
+      "champs": [
+        {
+          "id": "lien_label",
+          "type": "texte",
+          "calque": "LIEN_LABEL",
+          "cadre": "LIEN_LABEL_ZONE",
+          "libelle": "Titre du lien",
+          "exemple": "SUR PLACE ET EN DIRECT",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 7
+        },
+        {
+          "id": "lien",
+          "type": "texte",
+          "calque": "LIEN",
+          "cadre": "LIEN_ZONE",
+          "libelle": "Où suivre",
+          "exemple": "Facebook · YouTube",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "INFOS : +236 00 00 00 00   ·   SALLE PRINCIPALE, BANGUI",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "Rév. Daniel MBAYE",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 21
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

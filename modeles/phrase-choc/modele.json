@@ -1,0 +1,296 @@
+{
+  "id": "phrase-choc",
+  "nom": "Séminaire — phrase choc",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-b",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Arial-Black",
+    "Impact",
+    "Georgia-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "HEURE"
+      ],
+      "fond2": [
+        "LUEUR",
+        "BANDE"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "TITRE_2",
+        "ORATEUR_1",
+        "PILULE_2",
+        "POINT_LIEU",
+        "LIEU",
+        "CONTACT"
+      ],
+      "accent": [
+        "SURTITRE",
+        "TITRE_3",
+        "PILULE_1"
+      ],
+      "texte2": [
+        "VERSET"
+      ],
+      "sur": [
+        "DATES"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Bordeaux et or",
+        "fond": "#2b0710",
+        "fond2": "#c8283c",
+        "accent": "#f5c542",
+        "accent2": "#ffd9a8",
+        "texte": "#ffffff",
+        "texte2": "#f6dcdc",
+        "sur": "#2b0710"
+      },
+      {
+        "nom": "Bleu nuit",
+        "fond": "#00061a",
+        "fond2": "#2e7bff",
+        "accent": "#ff2e63",
+        "accent2": "#a8d8ff",
+        "texte": "#ffffff",
+        "texte2": "#d6e6ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      },
+      {
+        "nom": "Vert vif",
+        "fond": "#002a1c",
+        "fond2": "#00d68f",
+        "accent": "#ff6b00",
+        "accent2": "#b4ff4c",
+        "texte": "#ffffff",
+        "texte2": "#d6ffe9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Or",
+        "fond": "#1a1200",
+        "fond2": "#ffb000",
+        "accent": "#b30000",
+        "accent2": "#fff1a8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Phrase choc",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Type d’événement",
+          "exemple": "Séminaire de prière",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 27
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Phrase (ligne 1)",
+          "exemple": "CE QUE TU VOIS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 32
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Phrase (ligne 2)",
+          "exemple": "N’EST PAS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 59
+        },
+        {
+          "id": "titre_3",
+          "type": "texte",
+          "calque": "TITRE_3",
+          "cadre": "TITRE_3_ZONE",
+          "libelle": "Phrase (ligne 3)",
+          "exemple": "LA FIN",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 81
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Je suis l’Alpha et l’Oméga » — Apocalypse 22.13",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Date et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "DU 05 AU 07 MARS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "DÈS 16H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "SALLE PRINCIPALE, AVENUE DE L’ÉGLISE · BANGUI",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "Infos : +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "RÉV. DANIEL MBAYE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "nuit-de-gloire",
+  "nom": "Nuit de gloire — groupe",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "Impact",
+    "Arial-Black",
+    "Georgia-Italic",
+    "ArialMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "DATES",
+        "HEURE"
+      ],
+      "accent2": [
+        "EDITION",
+        "SOUS_TITRE",
+        "SEPARATEUR"
+      ],
+      "accent": [
+        "CARTE"
+      ],
+      "sur": [
+        "THEME_LABEL",
+        "THEME"
+      ],
+      "texte2": [
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Feu doré",
+        "fond": "#120400",
+        "fond2": "#ff7b00",
+        "accent": "#d90000",
+        "accent2": "#ffd27a",
+        "texte": "#ffffff",
+        "texte2": "#f5d9c0",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Bleu glace",
+        "fond": "#00061a",
+        "fond2": "#2e7bff",
+        "accent": "#ff2e63",
+        "accent2": "#a8d8ff",
+        "texte": "#ffffff",
+        "texte2": "#d6e6ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Violet",
+        "fond": "#0d0019",
+        "fond2": "#a84dff",
+        "accent": "#ff2e88",
+        "accent2": "#e2c2ff",
+        "texte": "#ffffff",
+        "texte2": "#ead9ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Or pur",
+        "fond": "#0f0b00",
+        "fond2": "#ffbf00",
+        "accent": "#c40000",
+        "accent2": "#fff3c4",
+        "texte": "#ffffff",
+        "texte2": "#f2e6c4",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Rouge",
+        "fond": "#140000",
+        "fond2": "#ff1e1e",
+        "accent": "#ffb300",
+        "accent2": "#ffd1d1",
+        "texte": "#ffffff",
+        "texte2": "#ffd6d6",
+        "sur": "#140000"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "edition",
+          "type": "texte",
+          "calque": "EDITION",
+          "cadre": "EDITION_ZONE",
+          "libelle": "Petite mention",
+          "exemple": "4ÈME ÉDITION",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "GLOIRE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 105
+        },
+        {
+          "id": "sous_titre",
+          "type": "texte",
+          "calque": "SOUS_TITRE",
+          "cadre": "SOUS_TITRE_ZONE",
+          "libelle": "Sous-titre",
+          "exemple": "NUIT DE LOUANGE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 19
+        }
+      ]
+    },
+    {
+      "titre": "Thème",
+      "champs": [
+        {
+          "id": "theme_label",
+          "type": "texte",
+          "calque": "THEME_LABEL",
+          "cadre": "THEME_LABEL_ZONE",
+          "libelle": "Mot au-dessus du thème",
+          "exemple": "THÈME",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 7
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème",
+          "exemple": "« Je lève mes yeux vers les montagnes » Psaume 121.1",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Date et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date",
+          "exemple": "SAM. 28 NOV.",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 16
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "22H00 05H30",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 14
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de groupe des orateurs",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

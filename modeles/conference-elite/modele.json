@@ -1,0 +1,270 @@
+{
+  "id": "conference-elite",
+  "nom": "Conférence — groupe d’orateurs",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-b",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "Impact",
+    "Arial-Black",
+    "Georgia-Italic",
+    "ArialMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "DATES",
+        "MOIS"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "SOUS_TITRE",
+        "CARTE_DATE"
+      ],
+      "accent2": [
+        "EDITION"
+      ],
+      "accent": [
+        "CARTE_THEME"
+      ],
+      "sur": [
+        "THEME_LABEL",
+        "THEME"
+      ],
+      "texte2": [
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Or",
+        "fond": "#1a1200",
+        "fond2": "#ffb000",
+        "accent": "#b30000",
+        "accent2": "#fff1a8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Rouge braise",
+        "fond": "#3a0000",
+        "fond2": "#ff2d2d",
+        "accent": "#ffd000",
+        "accent2": "#ff8a00",
+        "texte": "#ffffff",
+        "texte2": "#ffe0d6",
+        "sur": "#2a0000"
+      },
+      {
+        "nom": "Bleu électrique",
+        "fond": "#03104d",
+        "fond2": "#18a0ff",
+        "accent": "#ff5a1f",
+        "accent2": "#00e5ff",
+        "texte": "#ffffff",
+        "texte2": "#d2ecff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      },
+      {
+        "nom": "Vert vif",
+        "fond": "#002a1c",
+        "fond2": "#00d68f",
+        "accent": "#ff6b00",
+        "accent2": "#b4ff4c",
+        "texte": "#ffffff",
+        "texte2": "#d6ffe9",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "edition",
+          "type": "texte",
+          "calque": "EDITION",
+          "cadre": "EDITION_ZONE",
+          "libelle": "Édition",
+          "exemple": "3ÈME ÉDITION",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "Élite",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 112
+        },
+        {
+          "id": "sous_titre",
+          "type": "texte",
+          "calque": "SOUS_TITRE",
+          "cadre": "SOUS_TITRE_ZONE",
+          "libelle": "Sous-titre",
+          "exemple": "CONFÉRENCE DES LEADERS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 17
+        }
+      ]
+    },
+    {
+      "titre": "Thème",
+      "champs": [
+        {
+          "id": "theme_label",
+          "type": "texte",
+          "calque": "THEME_LABEL",
+          "cadre": "THEME_LABEL_ZONE",
+          "libelle": "Mot au-dessus du thème",
+          "exemple": "THÈME",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 7
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème",
+          "exemple": "« Levez-vous, bâtissons ! » Néhémie 2.18",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Date et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "20 – 22",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 26
+        },
+        {
+          "id": "mois",
+          "type": "texte",
+          "calque": "MOIS",
+          "cadre": "MOIS_ZONE",
+          "libelle": "Mois",
+          "exemple": "FÉVRIER 2027",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui · Dès 9H00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de groupe des orateurs",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

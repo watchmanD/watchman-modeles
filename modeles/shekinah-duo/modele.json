@@ -1,0 +1,332 @@
+{
+  "id": "shekinah-duo",
+  "nom": "Shekinah — deux orateurs",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Arial-Black",
+    "Impact",
+    "Georgia-Bold"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "fond2": [
+        "LUEUR_DROITE",
+        "VAGUE_2"
+      ],
+      "accent2": [
+        "LUEUR_BAS",
+        "ROLE_1",
+        "ROLE_2",
+        "VAGUE_1"
+      ],
+      "texte": [
+        "EGLISE",
+        "ORATEUR_1",
+        "ORATEUR_2",
+        "TITRE",
+        "SOUS_TITRE",
+        "SEPARATEUR",
+        "DATES",
+        "MOIS",
+        "HEURE"
+      ],
+      "texte2": [
+        "HEURE_LABEL"
+      ],
+      "accent": [
+        "BANDE"
+      ],
+      "sur": [
+        "POINT_LIEU",
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Néon",
+        "fond": "#3a00a8",
+        "fond2": "#ff2fb0",
+        "accent": "#ff1f3d",
+        "accent2": "#ff9a00",
+        "texte": "#ffffff",
+        "texte2": "#ffe1f5",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Océan",
+        "fond": "#002b8a",
+        "fond2": "#00d4ff",
+        "accent": "#ff3d00",
+        "accent2": "#00ffb3",
+        "texte": "#ffffff",
+        "texte2": "#d6f6ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Coucher de soleil",
+        "fond": "#7a0026",
+        "fond2": "#ff7a00",
+        "accent": "#1f2bff",
+        "accent2": "#ffd000",
+        "texte": "#ffffff",
+        "texte2": "#fff0d6",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Royal",
+        "fond": "#14002e",
+        "fond2": "#7f3dff",
+        "accent": "#ffb800",
+        "accent2": "#ff4fd8",
+        "texte": "#ffffff",
+        "texte2": "#eadcff",
+        "sur": "#14002e"
+      },
+      {
+        "nom": "Tropical",
+        "fond": "#003b2f",
+        "fond2": "#00c27a",
+        "accent": "#ff2a2a",
+        "accent2": "#ffe000",
+        "texte": "#ffffff",
+        "texte2": "#dcffef",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "Shekinah",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 88
+        },
+        {
+          "id": "sous_titre",
+          "type": "texte",
+          "calque": "SOUS_TITRE",
+          "cadre": "SOUS_TITRE_ZONE",
+          "libelle": "Petite phrase",
+          "exemple": "VIENS ET VOIS",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 15
+        }
+      ]
+    },
+    {
+      "titre": "Date",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Jour",
+          "exemple": "12.12",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 35
+        },
+        {
+          "id": "mois",
+          "type": "texte",
+          "calque": "MOIS",
+          "cadre": "MOIS_ZONE",
+          "libelle": "Mois et année",
+          "exemple": "DÉCEMBRE 2026",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "heure_label",
+          "type": "texte",
+          "calque": "HEURE_LABEL",
+          "cadre": "HEURE_LABEL_ZONE",
+          "libelle": "Avant l’heure",
+          "exemple": "À PARTIR DE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "17H00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 25
+        }
+      ]
+    },
+    {
+      "titre": "Lieu",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "SALLE PRINCIPALE, AVENUE DE L’ÉGLISE EN FACE DU GRAND MARCHÉ · BANGUI",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Orateurs",
+      "champs": [
+        {
+          "id": "role_1",
+          "type": "texte",
+          "calque": "ROLE_1",
+          "cadre": "ROLE_1_ZONE",
+          "libelle": "Titre orateur 1",
+          "exemple": "Invité",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 20
+        },
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur 1",
+          "exemple": "PAST. JOËL KABONGO",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 10
+        },
+        {
+          "id": "role_2",
+          "type": "texte",
+          "calque": "ROLE_2",
+          "cadre": "ROLE_2_ZONE",
+          "libelle": "Titre orateur 2",
+          "exemple": "Orateur",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 20
+        },
+        {
+          "id": "orateur_2",
+          "type": "texte",
+          "calque": "ORATEUR_2",
+          "cadre": "ORATEUR_2_ZONE",
+          "libelle": "Orateur 2",
+          "exemple": "RÉV. DANIEL MBAYE",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "droite",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Photos et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo orateur 1 (gauche)",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "photo_2",
+          "type": "image",
+          "calque": "PHOTO_2",
+          "libelle": "Photo orateur 2 (droite)",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_2"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

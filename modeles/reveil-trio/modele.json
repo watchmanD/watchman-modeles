@@ -1,0 +1,337 @@
+{
+  "id": "reveil-trio",
+  "nom": "Réveil — trois orateurs",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "Arial-Black",
+    "Impact",
+    "BrushScriptMT",
+    "ArialMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "fond2": [
+        "LUEUR_HAUT"
+      ],
+      "texte": [
+        "EGLISE",
+        "ORATEUR_1",
+        "ORATEUR_3",
+        "TITRE",
+        "SOUS_TITRE",
+        "DATES",
+        "MOIS",
+        "HEURE"
+      ],
+      "accent2": [
+        "ORATEUR_2",
+        "THEME_LABEL",
+        "SEPARATEUR"
+      ],
+      "accent": [
+        "BANDE"
+      ],
+      "sur": [
+        "THEME"
+      ],
+      "texte2": [
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Braise",
+        "fond": "#2a0000",
+        "fond2": "#ff6a00",
+        "accent": "#e00000",
+        "accent2": "#ffc300",
+        "texte": "#ffffff",
+        "texte2": "#ffe0cc",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Bleu royal",
+        "fond": "#000c2e",
+        "fond2": "#0077ff",
+        "accent": "#e00000",
+        "accent2": "#00d1ff",
+        "texte": "#ffffff",
+        "texte2": "#d8e9ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Pourpre",
+        "fond": "#1d002e",
+        "fond2": "#b000ff",
+        "accent": "#ff0055",
+        "accent2": "#ffcc00",
+        "texte": "#ffffff",
+        "texte2": "#f0d9ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Or",
+        "fond": "#1a1200",
+        "fond2": "#ffb000",
+        "accent": "#b30000",
+        "accent2": "#fff1a8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Vert feu",
+        "fond": "#001f12",
+        "fond2": "#00c853",
+        "accent": "#d50000",
+        "accent2": "#c6ff00",
+        "texte": "#ffffff",
+        "texte2": "#dcffe6",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre et thème",
+      "champs": [
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "RÉVEIL 21",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 91
+        },
+        {
+          "id": "sous_titre",
+          "type": "texte",
+          "calque": "SOUS_TITRE",
+          "cadre": "SOUS_TITRE_ZONE",
+          "libelle": "Sous-titre",
+          "exemple": "21 JOURS DE PRIÈRE, DE JEÛNE ET DE MIRACLES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        },
+        {
+          "id": "theme_label",
+          "type": "texte",
+          "calque": "THEME_LABEL",
+          "cadre": "THEME_LABEL_ZONE",
+          "libelle": "Mot au-dessus du thème",
+          "exemple": "Thème",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 15
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème",
+          "exemple": "LES CHOSES QUE L’ŒIL N’A POINT VUES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Dates et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "02 › 22",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 34
+        },
+        {
+          "id": "mois",
+          "type": "texte",
+          "calque": "MOIS",
+          "cadre": "MOIS_ZONE",
+          "libelle": "Mois et année",
+          "exemple": "NOVEMBRE 2026",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Horaires",
+          "exemple": "MATIN · 06H00 – 07H00 SOIR · 17H00 – 19H30",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 11
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Orateurs",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur 1",
+          "exemple": "PAST. ERNEST",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        },
+        {
+          "id": "orateur_2",
+          "type": "texte",
+          "calque": "ORATEUR_2",
+          "cadre": "ORATEUR_2_ZONE",
+          "libelle": "Orateur 2 (principal)",
+          "exemple": "RÉV. DANIEL MBAYE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        },
+        {
+          "id": "orateur_3",
+          "type": "texte",
+          "calque": "ORATEUR_3",
+          "cadre": "ORATEUR_3_ZONE",
+          "libelle": "Orateur 3",
+          "exemple": "PAST. PATRICK",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photos et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo orateur 1 (gauche)",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "photo_2",
+          "type": "image",
+          "calque": "PHOTO_2",
+          "libelle": "Photo orateur 2 (centre)",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_2"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "photo_3",
+          "type": "image",
+          "calque": "PHOTO_3",
+          "libelle": "Photo orateur 3 (droite)",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_3"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

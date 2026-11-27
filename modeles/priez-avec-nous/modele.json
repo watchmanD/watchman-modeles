@@ -1,0 +1,313 @@
+{
+  "id": "priez-avec-nous",
+  "nom": "Priez avec nous",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-27",
+  "serie": "2026-11-27-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "Impact",
+    "Arial-Black",
+    "BrushScriptMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "BANDE"
+      ],
+      "fond2": [
+        "LUEUR_CENTRE"
+      ],
+      "accent2": [
+        "RUBAN",
+        "CARTE"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "THEME",
+        "ORATEUR_1",
+        "CONTACT"
+      ],
+      "accent": [
+        "TITRE_2",
+        "PILULE"
+      ],
+      "sur": [
+        "PILULE_TXT",
+        "JOURS_LABEL",
+        "JOURS",
+        "HEURE",
+        "LIEN_LABEL",
+        "LIEN"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Flamme",
+        "fond": "#8a0b00",
+        "fond2": "#ff8a00",
+        "accent": "#ffd23f",
+        "accent2": "#ffe9c7",
+        "texte": "#ffffff",
+        "texte2": "#ffe2cf",
+        "sur": "#5a0d00"
+      },
+      {
+        "nom": "Violet",
+        "fond": "#2b0057",
+        "fond2": "#c24bff",
+        "accent": "#ffd23f",
+        "accent2": "#f1ddff",
+        "texte": "#ffffff",
+        "texte2": "#f3e3ff",
+        "sur": "#2b0057"
+      },
+      {
+        "nom": "Bleu ciel",
+        "fond": "#001a66",
+        "fond2": "#00a3ff",
+        "accent": "#ffd23f",
+        "accent2": "#d8f1ff",
+        "texte": "#ffffff",
+        "texte2": "#d8ecff",
+        "sur": "#001a66"
+      },
+      {
+        "nom": "Fuchsia",
+        "fond": "#6a0033",
+        "fond2": "#ff4f9a",
+        "accent": "#ffe066",
+        "accent2": "#ffd9ea",
+        "texte": "#ffffff",
+        "texte2": "#ffe0ee",
+        "sur": "#6a0033"
+      },
+      {
+        "nom": "Émeraude",
+        "fond": "#003d1f",
+        "fond2": "#25d366",
+        "accent": "#ffe066",
+        "accent2": "#dfffe9",
+        "texte": "#ffffff",
+        "texte2": "#dcffe8",
+        "sur": "#003d1f"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Titre et thème",
+      "champs": [
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (ligne 1)",
+          "exemple": "PRIEZ",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 88
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Titre (ligne 2)",
+          "exemple": "AVEC NOUS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 70
+        },
+        {
+          "id": "pilule_txt",
+          "type": "texte",
+          "calque": "PILULE_TXT",
+          "cadre": "PILULE_TXT_ZONE",
+          "libelle": "Étiquette",
+          "exemple": "THÈME",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème",
+          "exemple": "ARMÉS PAR LA PRIÈRE, VICTORIEUX EN CHRIST",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Jours et heure",
+      "champs": [
+        {
+          "id": "jours_label",
+          "type": "texte",
+          "calque": "JOURS_LABEL",
+          "cadre": "JOURS_LABEL_ZONE",
+          "libelle": "Titre du bloc",
+          "exemple": "JOURS ET HEURE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "jours",
+          "type": "texte",
+          "calque": "JOURS",
+          "cadre": "JOURS_ZONE",
+          "libelle": "Jours",
+          "exemple": "CHAQUE MARDI ET JEUDI",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 12
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "22H – 23H30",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 20
+        }
+      ]
+    },
+    {
+      "titre": "Diffusion",
+      "champs": [
+        {
+          "id": "lien_label",
+          "type": "texte",
+          "calque": "LIEN_LABEL",
+          "cadre": "LIEN_LABEL_ZONE",
+          "libelle": "Titre du lien",
+          "exemple": "EN DIRECT SUR",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "lien",
+          "type": "texte",
+          "calque": "LIEN",
+          "cadre": "LIEN_ZONE",
+          "libelle": "Où suivre",
+          "exemple": "Facebook & YouTube",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "POUR PLUS D’INFORMATIONS : +236 00 00 00 00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "Past. Victor NDOUBA",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 20
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}
