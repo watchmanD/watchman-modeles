@@ -1,6 +1,6 @@
 {
-  "mis_a_jour": "2026-11-27T12:52:59.513Z",
-  "total": 16,
+  "mis_a_jour": "2026-11-27T15:28:42.661Z",
+  "total": 22,
   "modeles": [
     {
       "id": "veillee-de-priere",
@@ -172,6 +172,72 @@
       "nom": "Action de grâce",
       "ajoute": "2026-11-27",
       "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/action-de-grace/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "nuit-adoration",
+      "nom": "Nuit d'adoration",
+      "ajoute": "2026-11-26",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/nuit-adoration/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "jeune-priere",
+      "nom": "Jeûne et prière",
+      "ajoute": "2026-11-26",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/jeune-priere/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "culte-special",
+      "nom": "Culte spécial — Clair",
+      "ajoute": "2026-11-26",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/culte-special/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "croisade-or",
+      "nom": "Croisade — Cadre doré",
+      "ajoute": "2026-11-26",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/croisade-or/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "convention-feu",
+      "nom": "Convention — Feu et gloire",
+      "ajoute": "2026-11-26",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/convention-feu/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "concert-gospel",
+      "nom": "Concert gospel live",
+      "ajoute": "2026-11-26",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/concert-gospel/",
       "fichiers": [
         "modele.json",
         "modele.psd",

@@ -1,0 +1,265 @@
+{
+  "id": "culte-special",
+  "nom": "Culte spécial — Clair",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-26",
+  "serie": "2026-11-26-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Arial-Black",
+    "Georgia-Italic",
+    "ArialMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "fond2": [
+        "PHOTO_1"
+      ],
+      "accent": [
+        "BARRE_VERTICALE",
+        "SURTITRE",
+        "BARRE",
+        "HEURE"
+      ],
+      "texte2": [
+        "EGLISE",
+        "THEME",
+        "LIEU",
+        "CONTACT"
+      ],
+      "texte": [
+        "TITRE",
+        "TITRE_2",
+        "DATES",
+        "ORATEUR_1"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Crème et or",
+        "fond": "#f6f1e7",
+        "fond2": "#cbbfa8",
+        "accent": "#b8860b",
+        "texte": "#1f1a12",
+        "texte2": "#5a5143"
+      },
+      {
+        "nom": "Blanc et bleu",
+        "fond": "#f5f8fc",
+        "fond2": "#b9c8dc",
+        "accent": "#1f5fbf",
+        "texte": "#0f1b2d",
+        "texte2": "#46566e"
+      },
+      {
+        "nom": "Rose poudré",
+        "fond": "#fbf0f1",
+        "fond2": "#e0c3c8",
+        "accent": "#b23a5a",
+        "texte": "#2a1418",
+        "texte2": "#6b4a50"
+      },
+      {
+        "nom": "Sauge",
+        "fond": "#eef3ee",
+        "fond2": "#b8cbb8",
+        "accent": "#2f6f4f",
+        "texte": "#132018",
+        "texte2": "#4c5f52"
+      },
+      {
+        "nom": "Nuit",
+        "fond": "#141414",
+        "fond2": "#3a3a3a",
+        "accent": "#e0b43a",
+        "texte": "#ffffff",
+        "texte2": "#bdbdbd"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (style manuscrit)",
+          "exemple": "Culte",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 46
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (ligne 1)",
+          "exemple": "SPÉCIAL",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 34
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Titre (ligne 2)",
+          "exemple": "D'ACTION DE GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 15
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Rendez grâces en toutes choses » 1 Thessaloniciens 5.18",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Date et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date",
+          "exemple": "DIMANCHE 28 DÉCEMBRE",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 18
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "9H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 15
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale · Bangui",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "Infos : +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "Rév. Daniel MBAYE",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur (portrait)",
+          "ajustement": "remplir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": []
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

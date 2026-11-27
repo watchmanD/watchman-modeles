@@ -1,0 +1,242 @@
+{
+  "id": "nuit-adoration",
+  "nom": "Nuit d'adoration",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-26",
+  "serie": "2026-11-26-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Impact",
+    "Georgia-Italic",
+    "Arial-Black",
+    "ArialMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "accent": [
+        "ANNEAU_1",
+        "SURTITRE",
+        "BARRE",
+        "CONTACT"
+      ],
+      "fond2": [
+        "PHOTO_1"
+      ],
+      "texte2": [
+        "EGLISE",
+        "THEME",
+        "LIEU"
+      ],
+      "texte": [
+        "ORATEUR_1",
+        "TITRE",
+        "DATES"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Violet royal",
+        "fond": "#2a0b45",
+        "fond2": "#5b2a86",
+        "accent": "#f2c14e",
+        "texte": "#ffffff",
+        "texte2": "#e7d9f5"
+      },
+      {
+        "nom": "Bleu nuit",
+        "fond": "#0b1a3d",
+        "fond2": "#23407a",
+        "accent": "#7fd3ff",
+        "texte": "#ffffff",
+        "texte2": "#d6e6ff"
+      },
+      {
+        "nom": "Bordeaux",
+        "fond": "#3d0a14",
+        "fond2": "#7a1f2e",
+        "accent": "#f5b942",
+        "texte": "#ffffff",
+        "texte2": "#f6dcdc"
+      },
+      {
+        "nom": "Émeraude",
+        "fond": "#062e26",
+        "fond2": "#1d6b57",
+        "accent": "#e9c46a",
+        "texte": "#ffffff",
+        "texte2": "#d7f0e8"
+      },
+      {
+        "nom": "Noir et or",
+        "fond": "#0d0d0d",
+        "fond2": "#3a3a3a",
+        "accent": "#d4a017",
+        "texte": "#ffffff",
+        "texte2": "#dddddd"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (style manuscrit)",
+          "exemple": "Nuit d'",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 46
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "ADORATION",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 77
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème ou verset",
+          "exemple": "« Entrez dans ses parvis avec des louanges »",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Date et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date et heure",
+          "exemple": "VENDREDI 12 DÉCEMBRE · 19H",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 15
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale · Bangui",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "Infos : +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "avec le Rév. Daniel MBAYE",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "remplir",
+          "masquerSiVide": true,
+          "masquerAussi": [
+            "ANNEAU_1"
+          ],
+          "masquerToujours": []
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

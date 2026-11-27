@@ -1,0 +1,234 @@
+{
+  "id": "jeune-priere",
+  "nom": "Jeûne et prière",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-26",
+  "serie": "2026-11-26-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "Impact",
+    "BrushScriptMT",
+    "Georgia-Italic",
+    "Arial-Black",
+    "ArialMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "texte2": [
+        "EGLISE",
+        "THEME",
+        "LIEU",
+        "CONTACT"
+      ],
+      "accent": [
+        "SURTITRE",
+        "TITRE_2",
+        "BARRE",
+        "HEURE"
+      ],
+      "texte": [
+        "TITRE",
+        "DATES"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Aube",
+        "fond": "#1b1035",
+        "fond2": "#3d2a6b",
+        "accent": "#ffb347",
+        "texte": "#ffffff",
+        "texte2": "#e9defa"
+      },
+      {
+        "nom": "Désert",
+        "fond": "#2a1a0a",
+        "fond2": "#5a3a1a",
+        "accent": "#f4c95d",
+        "texte": "#ffffff",
+        "texte2": "#f2e3cc"
+      },
+      {
+        "nom": "Ciel",
+        "fond": "#06243d",
+        "fond2": "#145a8a",
+        "accent": "#9be7ff",
+        "texte": "#ffffff",
+        "texte2": "#d4ecfa"
+      },
+      {
+        "nom": "Cendre",
+        "fond": "#151515",
+        "fond2": "#3a3a3a",
+        "accent": "#d9d9d9",
+        "texte": "#ffffff",
+        "texte2": "#bdbdbd"
+      },
+      {
+        "nom": "Vigne",
+        "fond": "#1f0a1a",
+        "fond2": "#4d1a40",
+        "accent": "#f28dc0",
+        "texte": "#ffffff",
+        "texte2": "#f6d7ea"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre",
+          "exemple": "PROGRAMME DE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "21 JOURS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 95
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Sous-titre (style manuscrit)",
+          "exemple": "de jeûne et de prière",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 39
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Cette sorte de démon ne sort que par la prière et le jeûne » Matthieu 17.21",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Dates et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "DU 5 AU 25 JANVIER 2027",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 15
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Horaire",
+          "exemple": "Chaque jour · 5h – 7h",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale · Bangui",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "Infos : +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Logo",
+      "champs": [
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

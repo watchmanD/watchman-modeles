@@ -1,0 +1,244 @@
+{
+  "id": "croisade-or",
+  "nom": "Croisade — Cadre doré",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-26",
+  "serie": "2026-11-26-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Georgia-Bold",
+    "BrushScriptMT",
+    "Georgia-Italic",
+    "Arial-Black",
+    "ArialMT"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "accent": [
+        "CADRE_HAUT",
+        "CADRE_BAS",
+        "CADRE_GAUCHE",
+        "CADRE_DROITE",
+        "EGLISE",
+        "SURTITRE",
+        "ANNEAU_1",
+        "DATES"
+      ],
+      "texte": [
+        "TITRE",
+        "TITRE_2",
+        "ORATEUR_1"
+      ],
+      "texte2": [
+        "THEME",
+        "LIEU"
+      ],
+      "fond2": [
+        "PHOTO_1"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Noir et or",
+        "fond": "#0b0b0b",
+        "fond2": "#2c2c2c",
+        "accent": "#d4af37",
+        "texte": "#ffffff",
+        "texte2": "#d9d2bf"
+      },
+      {
+        "nom": "Bordeaux et or",
+        "fond": "#2b0710",
+        "fond2": "#5c1a26",
+        "accent": "#e3b75b",
+        "texte": "#ffffff",
+        "texte2": "#f0d9c8"
+      },
+      {
+        "nom": "Marine et or",
+        "fond": "#0a1630",
+        "fond2": "#203a6b",
+        "accent": "#e0b75a",
+        "texte": "#ffffff",
+        "texte2": "#d4def0"
+      },
+      {
+        "nom": "Vert et or",
+        "fond": "#0b2a1f",
+        "fond2": "#1f5a44",
+        "accent": "#e2c275",
+        "texte": "#ffffff",
+        "texte2": "#d6eadf"
+      },
+      {
+        "nom": "Ivoire",
+        "fond": "#f4efe4",
+        "fond2": "#d8cfbd",
+        "accent": "#9c7a2b",
+        "texte": "#1d1a14",
+        "texte2": "#4a4337"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (style manuscrit)",
+          "exemple": "Grande",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 42
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (ligne 1)",
+          "exemple": "CROISADE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 59
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Titre (ligne 2)",
+          "exemple": "DE RÉVEIL",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 32
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème ou verset",
+          "exemple": "« Une nation sainte » — 1 Pierre 2.9",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Dates et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "DU 12 AU 14 DÉCEMBRE 2026 · 15H",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 13
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Stade de Sica 3 · Bangui",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "Rév. Daniel MBAYE",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "remplir",
+          "masquerSiVide": true,
+          "masquerAussi": [
+            "ANNEAU_1"
+          ],
+          "masquerToujours": []
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}
