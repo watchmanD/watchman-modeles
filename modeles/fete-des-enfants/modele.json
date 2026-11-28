@@ -1,0 +1,263 @@
+{
+  "id": "fete-des-enfants",
+  "nom": "Fête des enfants",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-28",
+  "serie": "2026-11-28-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Arial-Black",
+    "Impact"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "DATES"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent": [
+        "LUEUR_BAS",
+        "CONFETTI_1",
+        "CONFETTI_6",
+        "CONFETTI_7",
+        "PILULE_HEURE"
+      ],
+      "accent2": [
+        "CONFETTI_2",
+        "CONFETTI_4",
+        "CONFETTI_5",
+        "SURTITRE",
+        "TITRE_2",
+        "PROGRAMME"
+      ],
+      "texte": [
+        "CONFETTI_3",
+        "CONFETTI_8",
+        "EGLISE",
+        "TITRE",
+        "PILULE_DATE",
+        "LIEU"
+      ],
+      "sur": [
+        "HEURE"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Bleu électrique",
+        "fond": "#03104d",
+        "fond2": "#18a0ff",
+        "accent": "#ff5a1f",
+        "accent2": "#00e5ff",
+        "texte": "#ffffff",
+        "texte2": "#d2ecff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Vert vif",
+        "fond": "#002a1c",
+        "fond2": "#00d68f",
+        "accent": "#ff6b00",
+        "accent2": "#b4ff4c",
+        "texte": "#ffffff",
+        "texte2": "#d6ffe9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Flamme",
+        "fond": "#8a0b00",
+        "fond2": "#ff8a00",
+        "accent": "#ffd23f",
+        "accent2": "#ffe9c7",
+        "texte": "#ffffff",
+        "texte2": "#ffe2cf",
+        "sur": "#5a0d00"
+      },
+      {
+        "nom": "Fuchsia",
+        "fond": "#6a0033",
+        "fond2": "#ff4f9a",
+        "accent": "#ffe066",
+        "accent2": "#ffd9ea",
+        "texte": "#ffffff",
+        "texte2": "#ffe0ee",
+        "sur": "#6a0033"
+      },
+      {
+        "nom": "Turquoise",
+        "fond": "#00303a",
+        "fond2": "#00e0c6",
+        "accent": "#ff3d7f",
+        "accent2": "#fff27a",
+        "texte": "#ffffff",
+        "texte2": "#d9fff9",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Grande",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 31
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (ligne 1)",
+          "exemple": "FÊTE DES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 39
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Titre (ligne 2)",
+          "exemple": "ENFANTS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 81
+        }
+      ]
+    },
+    {
+      "titre": "Date et heure",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date",
+          "exemple": "SAMEDI 19 DÉC.",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 16
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "10H00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 27
+        }
+      ]
+    },
+    {
+      "titre": "Programme et lieu",
+      "champs": [
+        {
+          "id": "programme",
+          "type": "texte",
+          "calque": "PROGRAMME",
+          "cadre": "PROGRAMME_ZONE",
+          "libelle": "Programme",
+          "exemple": "Jeux · Chants · Sketchs · Cadeaux",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 22
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle des enfants, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de groupe des enfants",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

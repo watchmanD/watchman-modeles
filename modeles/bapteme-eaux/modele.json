@@ -1,0 +1,285 @@
+{
+  "id": "bapteme-eaux",
+  "nom": "Culte de baptême",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-28",
+  "serie": "2026-11-28-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "Arial-Black",
+    "Impact",
+    "BrushScriptMT",
+    "Georgia-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "DATES",
+        "MOIS"
+      ],
+      "fond2": [
+        "LUEUR",
+        "VAGUE_2"
+      ],
+      "texte": [
+        "EGLISE",
+        "SURTITRE",
+        "TITRE",
+        "VERSET",
+        "CARTE_DATE"
+      ],
+      "accent2": [
+        "VAGUE_1",
+        "TITRE_2"
+      ],
+      "accent": [
+        "CARTE_INFO"
+      ],
+      "sur": [
+        "ORATEUR_1",
+        "HEURE"
+      ],
+      "texte2": [
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Océan",
+        "fond": "#001a3a",
+        "fond2": "#00a8ff",
+        "accent": "#ffd400",
+        "accent2": "#7ff3ff",
+        "texte": "#ffffff",
+        "texte2": "#d6f4ff",
+        "sur": "#001a3a"
+      },
+      {
+        "nom": "Lagon",
+        "fond": "#003b46",
+        "fond2": "#00c2b8",
+        "accent": "#ff6f3c",
+        "accent2": "#e0fffb",
+        "texte": "#ffffff",
+        "texte2": "#d9fffb",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Bleu nuit",
+        "fond": "#00061a",
+        "fond2": "#2e7bff",
+        "accent": "#ff2e63",
+        "accent2": "#a8d8ff",
+        "texte": "#ffffff",
+        "texte2": "#d6e6ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Turquoise",
+        "fond": "#00303a",
+        "fond2": "#00e0c6",
+        "accent": "#ff3d7f",
+        "accent2": "#fff27a",
+        "texte": "#ffffff",
+        "texte2": "#d9fff9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre",
+          "exemple": "CULTE DE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 15
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal (devant)",
+          "exemple": "BAPTÊME",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 88
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Sous-titre (manuscrit)",
+          "exemple": "dans les eaux",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 34
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Que chacun de vous soit baptisé » — Actes 2.38",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Date et heure",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Jour",
+          "exemple": "DIM. 17",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 26
+        },
+        {
+          "id": "mois",
+          "type": "texte",
+          "calque": "MOIS",
+          "cadre": "MOIS_ZONE",
+          "libelle": "Mois",
+          "exemple": "JANVIER 2027",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure et consigne",
+          "exemple": "RENDEZ-VOUS À 08H00 · TENUE BLANCHE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Officiant et lieu",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Officiant",
+          "exemple": "Officiant : Rév. Daniel MBAYE",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'officiant",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

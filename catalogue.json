@@ -1,7 +1,62 @@
 {
-  "mis_a_jour": "2026-11-27T15:28:42.661Z",
-  "total": 22,
+  "mis_a_jour": "2026-11-28T04:50:23.049Z",
+  "total": 27,
   "modeles": [
+    {
+      "id": "nuit-du-passage",
+      "nom": "Nuit du passage — Nouvel An",
+      "ajoute": "2026-11-28",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/nuit-du-passage/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "noel-lumiere",
+      "nom": "Joyeux Noël — culte",
+      "ajoute": "2026-11-28",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/noel-lumiere/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "fete-des-enfants",
+      "nom": "Fête des enfants",
+      "ajoute": "2026-11-28",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/fete-des-enfants/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "femmes-de-valeur",
+      "nom": "Conférence des femmes",
+      "ajoute": "2026-11-28",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/femmes-de-valeur/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "bapteme-eaux",
+      "nom": "Culte de baptême",
+      "ajoute": "2026-11-28",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/bapteme-eaux/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
     {
       "id": "veillee-de-priere",
       "nom": "Veillée de prière",
