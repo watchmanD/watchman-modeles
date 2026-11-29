@@ -12,17 +12,23 @@ const TEMPLATES = require(path.resolve(fichierSerie));
 const SERIE = path.basename(fichierSerie, '.js');
 const AJOUTE = SERIE.slice(0, 10);
 const REMPLACER = process.argv.includes('--remplacer');
+const VERSION = new Date().toISOString();
 
 const W = 1080, H = 1350;
 const NM = path.join(__dirname, 'node_modules/@expo-google-fonts');
+// Polices professionnelles (Google Fonts, licence OFL) — à installer une fois sur l'ordinateur (dossier polices/)
 const FONTS = {
-  impact:   { ps: 'Impact',          file: 'anton/400Regular/Anton_400Regular.ttf', fam: 'Anton' },
-  black:    { ps: 'Arial-Black',     file: 'archivo-black/400Regular/ArchivoBlack_400Regular.ttf', fam: 'Archivo Black' },
-  serif:    { ps: 'Georgia-Bold',    file: 'gelasio/700Bold/Gelasio_700Bold.ttf', fam: 'GelasioB' },
-  serifi:   { ps: 'Georgia-Italic',  file: 'gelasio/400Regular_Italic/Gelasio_400Regular_Italic.ttf', fam: 'GelasioI' },
-  script:   { ps: 'BrushScriptMT',   file: 'yesteryear/400Regular/Yesteryear_400Regular.ttf', fam: 'Yesteryear' },
-  bold:     { ps: 'Arial-BoldMT',    file: 'arimo/700Bold/Arimo_700Bold.ttf', fam: 'ArimoB' },
-  regular:  { ps: 'ArialMT',         file: 'arimo/400Regular/Arimo_400Regular.ttf', fam: 'ArimoR' },
+  impact:  { ps: 'Anton-Regular',              file: 'anton/400Regular/Anton_400Regular.ttf', fam: 'Anton' },
+  bebas:   { ps: 'BebasNeue-Regular',          file: 'bebas-neue/400Regular/BebasNeue_400Regular.ttf', fam: 'Bebas Neue' },
+  oswald:  { ps: 'Oswald-Bold',                file: 'oswald/700Bold/Oswald_700Bold.ttf', fam: 'OswaldB' },
+  black:   { ps: 'Montserrat-Black',           file: 'montserrat/900Black/Montserrat_900Black.ttf', fam: 'MontserratBlack' },
+  bold:    { ps: 'Montserrat-Bold',            file: 'montserrat/700Bold/Montserrat_700Bold.ttf', fam: 'MontserratBold' },
+  regular: { ps: 'Montserrat-Medium',          file: 'montserrat/500Medium/Montserrat_500Medium.ttf', fam: 'MontserratMedium' },
+  serif:   { ps: 'PlayfairDisplay-Bold',       file: 'playfair-display/700Bold/PlayfairDisplay_700Bold.ttf', fam: 'PlayfairB' },
+  serifi:  { ps: 'PlayfairDisplay-Italic',     file: 'playfair-display/400Regular_Italic/PlayfairDisplay_400Regular_Italic.ttf', fam: 'PlayfairI' },
+  serifn:  { ps: 'PlayfairDisplay-BlackItalic', file: 'playfair-display/900Black_Italic/PlayfairDisplay_900Black_Italic.ttf', fam: 'PlayfairBI' },
+  script:  { ps: 'KaushanScript-Regular',      file: 'kaushan-script/400Regular/KaushanScript_400Regular.ttf', fam: 'Kaushan' },
+  elegant: { ps: 'GreatVibes-Regular',         file: 'great-vibes/400Regular/GreatVibes_400Regular.ttf', fam: 'GreatVibes' },
 };
 for (const f of Object.values(FONTS)) GlobalFonts.registerFromPath(path.join(NM, f.file), f.fam);
 
@@ -31,7 +37,73 @@ const hex = (h) => ({ r: parseInt(h.slice(1, 3), 16), g: parseInt(h.slice(3, 5),
 // ---------- Effets (calques pixels neutres, se fondent sur la couleur de fond) ----------
 let seed = 7;
 const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+function bruit(w, h, graine) {
+  // bruit de valeur lissé, plusieurs octaves (fbm) → tableau 0..1
+  let sd = graine * 9301 + 49297; const r = () => ((sd = (sd * 233280 + 49297) % 233280) / 233280);
+  const out = new Float32Array(w * h);
+  let amp = 1, tot = 0;
+  for (let o = 0; o < 6; o++) {
+    const g = 3 * 2 ** o, gw = g + 2, gh = Math.ceil(g * h / w) + 2;
+    const grille = new Float32Array(gw * gh).map(() => r());
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const fx = (x / w) * g, fy = (y / w) * g, ix = Math.floor(fx), iy = Math.floor(fy);
+      const tx = fx - ix, ty = fy - iy, sx = tx * tx * (3 - 2 * tx), sy = ty * ty * (3 - 2 * ty);
+      const v00 = grille[iy * gw + ix], v10 = grille[iy * gw + ix + 1], v01 = grille[(iy + 1) * gw + ix], v11 = grille[(iy + 1) * gw + ix + 1];
+      out[y * w + x] += amp * ((v00 * (1 - sx) + v10 * sx) * (1 - sy) + (v01 * (1 - sx) + v11 * sx) * sy);
+    }
+    tot += amp; amp *= 0.55;
+  }
+  for (let i = 0; i < out.length; i++) out[i] /= tot;
+  return out;
+}
 const FX = {
+  nuages(ctx, o) {
+    // nuages / fumée réalistes : bruit fractal calculé au quart de la taille puis agrandi
+    const w = 270, h = 338, n = bruit(w, h, o.graine ?? 3);
+    const c = createCanvas(w, h), x = c.getContext('2d'), id = x.createImageData(w, h);
+    const y0 = (o.y0 ?? 0) / 4, y1 = (o.y1 ?? H) / 4, seuil = o.seuil ?? 0.45, force = o.force ?? 1;
+    for (let y = 0; y < h; y++) {
+      const zone = y < y0 || y > y1 ? 0 : Math.min(1, (y - y0) / 30, (y1 - y) / 30);
+      for (let xx = 0; xx < w; xx++) {
+        const v = Math.max(0, (n[y * w + xx] - seuil) / (1 - seuil));
+        const i = (y * w + xx) * 4; id.data[i] = id.data[i + 1] = id.data[i + 2] = 255; id.data[i + 3] = Math.min(255, v * v * 600 * force * zone);
+      }
+    }
+    x.putImageData(id, 0, 0);
+    ctx.imageSmoothingQuality = 'high'; ctx.drawImage(c, 0, 0, W, H);
+  },
+  fuites(ctx, o) {
+    // fuites de lumière (taches lumineuses diagonales sur les bords)
+    for (const f of o.liste ?? [{ x: 0, y: 0, r: 520 }, { x: W, y: H * 0.55, r: 420 }]) {
+      ctx.save(); ctx.translate(f.x, f.y); ctx.rotate(f.a ?? -0.6); ctx.scale(1, f.e ?? 0.45);
+      const g = ctx.createRadialGradient(0, 0, 0, 0, 0, f.r);
+      g.addColorStop(0, 'rgba(255,255,255,0.95)'); g.addColorStop(0.4, 'rgba(255,255,255,0.35)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, f.r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    }
+  },
+  flare(ctx, o) {
+    // reflet d'objectif : point chaud + anneaux le long d'une ligne
+    const x0 = o.x ?? W * 0.8, y0 = o.y ?? H * 0.15, x1 = W - x0, y1 = H - y0;
+    const h = ctx.createRadialGradient(x0, y0, 0, x0, y0, 260);
+    h.addColorStop(0, 'rgba(255,255,255,1)'); h.addColorStop(0.08, 'rgba(255,255,255,0.8)'); h.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = h; ctx.fillRect(0, 0, W, H);
+    ctx.save(); ctx.translate(x0, y0); ctx.scale(1, 0.04); const s = ctx.createRadialGradient(0, 0, 0, 0, 0, 700);
+    s.addColorStop(0, 'rgba(255,255,255,0.9)'); s.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = s; ctx.beginPath(); ctx.arc(0, 0, 700, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    [[0.25, 40, 0.18], [0.45, 70, 0.1], [0.6, 25, 0.25], [0.8, 110, 0.07], [1.0, 55, 0.14]].forEach(([t, r, a]) => {
+      const cx = x0 + (x1 - x0) * t, cy = y0 + (y1 - y0) * t;
+      const g = ctx.createRadialGradient(cx, cy, r * 0.6, cx, cy, r);
+      g.addColorStop(0, `rgba(255,255,255,${a * 0.5})`); g.addColorStop(0.85, `rgba(255,255,255,${a})`); g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
+    });
+  },
+  poussiere(ctx, o) {
+    for (let i = 0; i < (o.n ?? 400); i++) {
+      const x = rnd() * W, y = rnd() * H, r = rnd() < 0.9 ? 0.6 + rnd() * 1.4 : 2 + rnd() * 4;
+      const g = ctx.createRadialGradient(x, y, 0, x, y, r * 2);
+      g.addColorStop(0, `rgba(255,255,255,${0.3 + rnd() * 0.6})`); g.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = g; ctx.fillRect(x - r * 2, y - r * 2, r * 4, r * 4);
+    }
+  },
   trame(ctx, o) {
     const pas = o.pas ?? 9; ctx.fillStyle = '#fff';
     for (let y = 0; y < H; y += pas) for (let x = (y / pas) % 2 ? pas / 2 : 0; x < W; x += pas) {
@@ -93,7 +165,8 @@ const FX = {
       ctx.lineTo(p.tx + p.w, H); ctx.lineTo(p.tx - p.w, H); ctx.fill();
     }
   },
-  fumee(ctx, o) {
+  fumee(ctx, o) { return FX.nuages(ctx, { y0: o.y0 ?? H * 0.5, y1: o.y1 ?? H, seuil: 0.42, force: 0.9, graine: Math.floor(rnd() * 100) }); },
+  fumeeAncienne(ctx, o) {
     for (let i = 0; i < (o.n ?? 26); i++) {
       const x = rnd() * W, y = (o.y0 ?? H * 0.55) + rnd() * ((o.y1 ?? H) - (o.y0 ?? H * 0.55)), r = 120 + rnd() * 220;
       const g = ctx.createRadialGradient(x, y, 0, x, y, r);
@@ -191,6 +264,34 @@ function tracerForme(ctx, s) {
   else ctx.rect(s.x, s.y, s.w, s.h);
 }
 
+// ---------- Effets de calque Photoshop ----------
+const px = (v) => ({ units: 'Pixels', value: v });
+const blanc = { r: 255, g: 255, b: 255 }, noir = { r: 0, g: 0, b: 0 };
+function effetPar(t) {
+  if (t.effet) return t.effet;
+  if (!t.ombre) return 'aucun';
+  if (['impact', 'bebas', 'oswald', 'serifn'].includes(t.font)) return 'titre';
+  if (['script', 'elegant'].includes(t.font)) return 'lueur';
+  return 'ombre';
+}
+function effetsCalque(effet, size) {
+  const k = Math.max(0.4, size / 200);
+  const ombre = { enabled: true, present: true, showInDialog: true, color: noir, opacity: 0.55, angle: 90, distance: px(Math.round(8 * k)), size: px(Math.round(26 * k)), blendMode: 'multiply', useGlobalLight: false };
+  const brillance = { enabled: true, present: true, showInDialog: true, blendMode: 'overlay', opacity: 0.6, angle: 90, type: 'linear', align: true, scale: 100,
+    gradient: { name: 'Brillance', type: 'solid', smoothness: 100, colorStops: [{ color: blanc, location: 0, midpoint: 0.5 }, { color: noir, location: 1, midpoint: 0.55 }], opacityStops: [{ opacity: 1, location: 0, midpoint: 0.5 }, { opacity: 1, location: 1, midpoint: 0.5 }] } };
+  const relief = { enabled: true, present: true, showInDialog: true, style: 'inner bevel', technique: 'smooth', strength: 1.2, direction: 'up', size: px(Math.round(5 * k)), soften: px(0), angle: 90, altitude: 40, useGlobalLight: false,
+    highlightBlendMode: 'screen', highlightColor: blanc, highlightOpacity: 0.55, shadowBlendMode: 'multiply', shadowColor: noir, shadowOpacity: 0.35 };
+  const lueur = { enabled: true, present: true, showInDialog: true, color: blanc, blendMode: 'screen', opacity: 0.5, size: px(Math.round(34 * k)), technique: 'softer', source: 'edge', range: 0.5, choke: px(0) };
+  const contour = { enabled: true, present: true, showInDialog: true, size: px(Math.max(2, Math.round(4 * k))), position: 'outside', fillType: 'color', blendMode: 'normal', opacity: 1, color: blanc };
+  if (effet === 'titre') return { dropShadow: [ombre], gradientOverlay: [brillance], bevel: relief };
+  if (effet === 'metal') return { dropShadow: [ombre], gradientOverlay: [{ ...brillance, opacity: 0.85 }], bevel: { ...relief, size: px(Math.round(8 * k)) }, stroke: [contour] };
+  if (effet === 'lueur') return { outerGlow: lueur, dropShadow: [{ ...ombre, opacity: 0.35 }] };
+  if (effet === 'neon') return { outerGlow: { ...lueur, opacity: 0.85, size: px(Math.round(50 * k)) } };
+  if (effet === 'contour') return { stroke: [contour], dropShadow: [ombre] };
+  if (effet === 'ombre') return { dropShadow: [ombre] };
+  return undefined;
+}
+
 // ---------- Texte ----------
 function police(f, size) { return `${size}px "${FONTS[f].fam}"`; }
 function mesure(ctx, t) {
@@ -205,7 +306,20 @@ function ajusterTaille(ctx, t) {
 }
 
 // ---------- Construction ----------
-function construire(tpl, dossier) {
+// Ajoute à chaque modèle des textures réalistes (nuages légers + poussière lumineuse), sauf tpl.sansTextures
+function enrichir(tpl) {
+  if (tpl.sansTextures || tpl.calques.some((l) => l.nom === 'Nuages')) return tpl;
+  const calques = tpl.calques.slice();
+  const graine = [...tpl.id].reduce((a, c) => a + c.charCodeAt(0), 0) % 97;
+  let i = 0; calques.forEach((l, j) => { if (l.k === 'fond' || l.k === 'lueur') i = j + 1; });
+  calques.splice(i, 0, { k: 'fx', nom: 'Nuages', fx: 'nuages', o: { seuil: 0.5, force: 0.7, graine }, blend: 'screen', opacity: 0.4 });
+  const t = calques.findIndex((l) => l.k === 'texte');
+  calques.splice(t < 0 ? calques.length : t, 0, { k: 'fx', nom: 'Poussière lumineuse', fx: 'poussiere', o: { n: 350 }, blend: 'screen', opacity: 0.7, seed: graine + 1 });
+  return { ...tpl, calques };
+}
+
+function construire(tplBrut, dossier) {
+  const tpl = enrichir(tplBrut);
   const pal = tpl.palettes[0];
   const col = (c) => hex(pal[c] ?? c);
   const calques = []; // ordre bas → haut
@@ -288,9 +402,26 @@ function construire(tpl, dossier) {
       ajouterRaster(t.nom, (x) => {
         x.font = police(t.font, t.size); x.letterSpacing = `${t.track || 0}px`; x.textAlign = align; x.textBaseline = 'alphabetic';
         x.fillStyle = `rgb(${couleur.r},${couleur.g},${couleur.b})`;
-        if (t.ombre) { x.shadowColor = 'rgba(0,0,0,0.55)'; x.shadowBlur = 30; x.shadowOffsetY = 8; }
+        const effet = effetPar(t), k = Math.max(0.4, t.size / 200);
         x.translate(t.x, t.y); if (t.italique) x.transform(1, 0, -0.21, 1, 0, 0);
-        m.lignes.forEach((l, i) => x.fillText(l, 0, i * lead));
+        const ecrire = () => m.lignes.forEach((l, i) => x.fillText(l, 0, i * lead));
+        // ombre portée / lueur
+        x.save();
+        if (effet === 'lueur' || effet === 'neon') { x.shadowColor = `rgba(255,255,255,${effet === 'neon' ? 0.9 : 0.6})`; x.shadowBlur = (effet === 'neon' ? 50 : 34) * k; }
+        else if (effet !== 'aucun') { x.shadowColor = 'rgba(0,0,0,0.55)'; x.shadowBlur = 26 * k; x.shadowOffsetY = 8 * k; }
+        ecrire(); x.restore();
+        if (effet === 'metal' || effet === 'contour') {
+          x.save(); x.strokeStyle = '#fff'; x.lineWidth = Math.max(4, 8 * k); x.lineJoin = 'round';
+          m.lignes.forEach((l, i) => x.strokeText(l, 0, i * lead)); x.restore(); ecrire();
+        }
+        // brillance (dégradé clair → sombre posé sur la couleur du texte)
+        if (effet === 'titre' || effet === 'metal') {
+          const haut = -m.asc, bas = (m.lignes.length - 1) * lead + m.desc;
+          const g = x.createLinearGradient(0, haut, 0, bas);
+          const f = effet === 'metal' ? 0.5 : 0.32;
+          g.addColorStop(0, `rgba(255,255,255,${f})`); g.addColorStop(0.5, 'rgba(255,255,255,0)'); g.addColorStop(1, `rgba(0,0,0,${f})`);
+          x.save(); x.globalCompositeOperation = 'source-atop'; x.fillStyle = g; x.fillRect(-W * 2, haut - 10, W * 4, bas - haut + 20); x.restore();
+        }
       }, {
         text: {
           text: t.text.replace(/\n/g, '\r'),
@@ -299,7 +430,7 @@ function construire(tpl, dossier) {
           style: { font: { name: FONTS[t.font].ps }, fontSize: t.size, fauxItalic: !!t.italique, fillColor: couleur, tracking: Math.round(((t.track || 0) / t.size) * 1000), autoLeading: false, leading: lead },
           paragraphStyle: { justification: align },
         },
-        effects: t.ombre ? { dropShadow: [{ enabled: true, present: true, showInDialog: true, color: { r: 0, g: 0, b: 0 }, opacity: 0.6, angle: 90, distance: { units: 'Pixels', value: 8 }, size: { units: 'Pixels', value: 30 }, blendMode: 'multiply', useGlobalLight: false }] } : undefined,
+        effects: effetsCalque(effetPar(t), t.size),
       });
       // zone (invisible) qui limite le texte : largeur w, hauteur du texte
       if (t.champ !== false) {
@@ -346,7 +477,7 @@ function construire(tpl, dossier) {
       }),
     });
   }
-  const json = { id: tpl.id, nom: tpl.nom, auteur: 'Watchman Studio', ajoute: AJOUTE, serie: SERIE, format: '1080 × 1350 px', psd: 'modele.psd', apercu: 'apercu.jpg',
+  const json = { id: tpl.id, nom: tpl.nom, auteur: 'Watchman Studio', ajoute: AJOUTE, serie: SERIE, version: VERSION, format: '1080 × 1350 px', psd: 'modele.psd', apercu: 'apercu.jpg',
     polices: [...new Set(textes.map((t) => FONTS[t.font].ps))], couleurs: { roles, palettes: tpl.palettes }, sections };
   fs.writeFileSync(path.join(dossier, 'modele.json'), JSON.stringify(json, null, 2));
   return composite;

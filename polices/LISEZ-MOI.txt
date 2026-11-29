@@ -1,0 +1,8 @@
+POLICES WATCHMAN STUDIO — à installer une seule fois
+
+Windows : sélectionnez tous les fichiers .ttf de ce dossier, clic droit → « Installer pour tous les utilisateurs ».
+Mac : double-cliquez sur chaque fichier .ttf → « Installer ».
+Puis fermez et rouvrez Photoshop.
+
+Ces polices viennent de Google Fonts (licence libre SIL Open Font License) :
+Anton, Bebas Neue, Oswald, Montserrat, Playfair Display, Kaushan Script, Great Vibes.

@@ -10,6 +10,7 @@ et télécharge les nouveaux dossiers de `modeles/`. Tout ce qui est poussé sur
 - `generateur/series/AAAA-MM-JJ-x.js` : la **source** des modèles, une série par fichier (tableau de modèles).
 - `generateur/build.js` : construit une série → `modeles/<id>/`, `apercus/<serie>.png`, puis `catalogue.json`.
 - `generateur/catalogue.js` : reconstruit `catalogue.json` seul.
+- `polices/` et `polices-watchman.zip` : les polices à installer une fois (licence OFL).
 
 ## Ajouter des modèles
 
@@ -32,7 +33,14 @@ Ne jamais copier une affiche existante (textes, compositions, logos, noms réels
   pour qu'il passe derrière la personne, ou **après** pour qu'il passe devant. `personnes: n` pour une photo de groupe.
 - Infos dans des cartouches (`forme` RR), bandes (`R`), pilules, séparateurs ; lieu avec un point (`E`).
 - Rôles de couleur : `fond, fond2, accent, accent2, texte, texte2, sur` (texte posé sur `accent`). 5 palettes par modèle, vives et contrastées.
-- Polices autorisées uniquement : `impact, black, bold, regular, serif, serifi, script` (polices système Windows/Mac).
+- Polices (fichiers dans `polices/`, installées une fois par l'utilisateur) : `impact` (Anton), `bebas` (Bebas Neue), `oswald` (Oswald Bold),
+  `black` / `bold` / `regular` (Montserrat Black/Bold/Medium), `serif` / `serifi` / `serifn` (Playfair Bold / Italic / Black Italic),
+  `script` (Kaushan Script, pinceau), `elegant` (Great Vibes, calligraphie fine). Aucune autre police.
+- Effets Photoshop sur les textes (`effet:`) : `titre` (brillance + relief + ombre, défaut des titres `impact/bebas/oswald` avec `ombre: true`),
+  `metal` (brillance forte + relief + contour blanc), `lueur` (halo blanc, défaut des `script/elegant` avec ombre), `neon`, `contour`, `ombre`, `aucun`.
+  Ils sont neutres (blanc/noir) et suivent donc toutes les palettes.
+- Textures automatiques ajoutées par build.js à chaque modèle : `Nuages` (fumée fractale) et `Poussière lumineuse` (désactiver : `sansTextures: true`).
+  Effets supplémentaires disponibles : `nuages` (o: seuil, force, y0, y1, graine), `fuites` (fuites de lumière), `flare` (reflet d'objectif), `poussiere`.
 - Chaque texte a une largeur `w` qui ne déborde pas du format ni d'une autre zone ; textes ≥ 22 px.
 - Ids : minuscules, chiffres et tirets, uniques dans tout `modeles/`. Noms affichés en français.
 - Textes d'exemple neutres : « MINISTÈRE DE LA GRÂCE », « Salle principale, avenue de l'Église · Bangui », « +236 00 00 00 00 ».

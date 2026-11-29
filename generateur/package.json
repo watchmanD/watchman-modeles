@@ -10,11 +10,13 @@
   "license": "ISC",
   "dependencies": {
     "@expo-google-fonts/anton": "^0.4.2",
-    "@expo-google-fonts/archivo-black": "^0.4.1",
-    "@expo-google-fonts/arimo": "^0.4.3",
-    "@expo-google-fonts/gelasio": "^0.4.1",
-    "@expo-google-fonts/yesteryear": "^0.4.1",
     "@napi-rs/canvas": "^1.2.1",
-    "ag-psd": "^34.2.3"
+    "ag-psd": "^34.2.3",
+    "@expo-google-fonts/bebas-neue": "^0.4.0",
+    "@expo-google-fonts/montserrat": "^0.4.0",
+    "@expo-google-fonts/playfair-display": "^0.4.0",
+    "@expo-google-fonts/kaushan-script": "^0.4.0",
+    "@expo-google-fonts/oswald": "^0.4.0",
+    "@expo-google-fonts/great-vibes": "^0.4.0"
   }
 }

@@ -4,15 +4,16 @@
   "auteur": "Watchman Studio",
   "ajoute": "2026-11-27",
   "serie": "2026-11-27-a",
+  "version": "2026-11-29T13:41:47.314Z",
   "format": "1080 × 1350 px",
   "psd": "modele.psd",
   "apercu": "apercu.jpg",
   "polices": [
-    "Arial-BoldMT",
-    "Impact",
-    "Arial-Black",
-    "Georgia-Italic",
-    "ArialMT"
+    "Montserrat-Bold",
+    "Anton-Regular",
+    "Montserrat-Black",
+    "PlayfairDisplay-Italic",
+    "Montserrat-Medium"
   ],
   "couleurs": {
     "roles": {
