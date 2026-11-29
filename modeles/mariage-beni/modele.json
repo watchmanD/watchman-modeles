@@ -1,0 +1,260 @@
+{
+  "id": "mariage-beni",
+  "nom": "Bénédiction nuptiale — mariage",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-29",
+  "serie": "2026-11-29-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Impact",
+    "Arial-Black",
+    "Georgia-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "RECEPTION"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent2": [
+        "LUEUR_BAS",
+        "ARCHE_2",
+        "SURTITRE"
+      ],
+      "texte": [
+        "ARCHE",
+        "EGLISE",
+        "TITRE",
+        "NOMS",
+        "PILULE",
+        "LIEU"
+      ],
+      "accent": [
+        "BANDE"
+      ],
+      "sur": [
+        "DATES"
+      ],
+      "texte2": [
+        "VERSET"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Champagne",
+        "fond": "#3a1a14",
+        "fond2": "#e8a06b",
+        "accent": "#ffffff",
+        "accent2": "#ffe3c2",
+        "texte": "#ffffff",
+        "texte2": "#ffeede",
+        "sur": "#3a1a14"
+      },
+      {
+        "nom": "Fuchsia",
+        "fond": "#6a0033",
+        "fond2": "#ff4f9a",
+        "accent": "#ffe066",
+        "accent2": "#ffd9ea",
+        "texte": "#ffffff",
+        "texte2": "#ffe0ee",
+        "sur": "#6a0033"
+      },
+      {
+        "nom": "Bordeaux et or",
+        "fond": "#2b0710",
+        "fond2": "#c8283c",
+        "accent": "#f5c542",
+        "accent2": "#ffd9a8",
+        "texte": "#ffffff",
+        "texte2": "#f6dcdc",
+        "sur": "#2b0710"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      },
+      {
+        "nom": "Bleu nuit",
+        "fond": "#00061a",
+        "fond2": "#2e7bff",
+        "accent": "#ff2e63",
+        "accent2": "#a8d8ff",
+        "texte": "#ffffff",
+        "texte2": "#d6e6ff",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Bénédiction nuptiale",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 30
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (derrière le couple)",
+          "exemple": "MARIAGE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 88
+        },
+        {
+          "id": "noms",
+          "type": "texte",
+          "calque": "NOMS",
+          "cadre": "NOMS_ZONE",
+          "libelle": "Noms des mariés",
+          "exemple": "Daniel & Ruth",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 46
+        }
+      ]
+    },
+    {
+      "titre": "Date et verset",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date et heure",
+          "exemple": "SAMEDI 16 JANVIER 2027 · 10H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 14
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Ce que Dieu a uni, que l’homme ne le sépare pas » — Marc 10.9",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Réception et lieu",
+      "champs": [
+        {
+          "id": "reception",
+          "type": "texte",
+          "calque": "RECEPTION",
+          "cadre": "RECEPTION_ZONE",
+          "libelle": "Mention",
+          "exemple": "RÉCEPTION À SUIVRE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo du couple",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

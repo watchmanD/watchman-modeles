@@ -1,7 +1,62 @@
 {
-  "mis_a_jour": "2026-11-28T04:50:23.049Z",
-  "total": 27,
+  "mis_a_jour": "2026-11-29T04:53:03.045Z",
+  "total": 32,
   "modeles": [
+    {
+      "id": "retraite-montagne",
+      "nom": "Retraite spirituelle",
+      "ajoute": "2026-11-29",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/retraite-montagne/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "paques-vivant",
+      "nom": "Pâques — Il est vivant",
+      "ajoute": "2026-11-29",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/paques-vivant/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "mariage-beni",
+      "nom": "Bénédiction nuptiale — mariage",
+      "ajoute": "2026-11-29",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/mariage-beni/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "jubile-eglise",
+      "nom": "Anniversaire de l’église",
+      "ajoute": "2026-11-29",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/jubile-eglise/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "hommes-batisseurs",
+      "nom": "Rencontre des hommes",
+      "ajoute": "2026-11-29",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/hommes-batisseurs/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
     {
       "id": "nuit-du-passage",
       "nom": "Nuit du passage — Nouvel An",

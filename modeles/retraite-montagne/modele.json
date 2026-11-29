@@ -1,0 +1,332 @@
+{
+  "id": "retraite-montagne",
+  "nom": "Retraite spirituelle",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-29",
+  "serie": "2026-11-29-a",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Arial-BoldMT",
+    "BrushScriptMT",
+    "Impact",
+    "Arial-Black",
+    "Georgia-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "MONTAGNES_LOIN",
+        "MONTAGNES",
+        "DATES",
+        "MOIS",
+        "INFOS"
+      ],
+      "fond2": [
+        "LUEUR",
+        "BANDE"
+      ],
+      "accent2": [
+        "SOLEIL",
+        "SURTITRE"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "CARTE",
+        "ORATEUR_1",
+        "ORATEUR_2",
+        "VERSET",
+        "LIEU"
+      ],
+      "accent": [
+        "PILULE_TITRE",
+        "SEPARATEUR",
+        "PILULE"
+      ],
+      "sur": [
+        "TITRE_2",
+        "MENTION"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Océan",
+        "fond": "#001a3a",
+        "fond2": "#00a8ff",
+        "accent": "#ffd400",
+        "accent2": "#7ff3ff",
+        "texte": "#ffffff",
+        "texte2": "#d6f4ff",
+        "sur": "#001a3a"
+      },
+      {
+        "nom": "Aube rose",
+        "fond": "#2a0b3d",
+        "fond2": "#ff7a59",
+        "accent": "#ffd23f",
+        "accent2": "#ffe6f0",
+        "texte": "#ffffff",
+        "texte2": "#ffe2da",
+        "sur": "#2a0b3d"
+      },
+      {
+        "nom": "Turquoise",
+        "fond": "#00303a",
+        "fond2": "#00e0c6",
+        "accent": "#ff3d7f",
+        "accent2": "#fff27a",
+        "texte": "#ffffff",
+        "texte2": "#d9fff9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      },
+      {
+        "nom": "Vert vif",
+        "fond": "#002a1c",
+        "fond2": "#00d68f",
+        "accent": "#ff6b00",
+        "accent2": "#b4ff4c",
+        "texte": "#ffffff",
+        "texte2": "#d6ffe9",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Retraite spirituelle",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 31
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "À L’ÉCART",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 72
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Sous-titre",
+          "exemple": "AVEC DIEU",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 16
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Venez à l’écart, et reposez-vous un peu » — Marc 6.31",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Dates et infos",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Jours",
+          "exemple": "26 › 28",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 34
+        },
+        {
+          "id": "mois",
+          "type": "texte",
+          "calque": "MOIS",
+          "cadre": "MOIS_ZONE",
+          "libelle": "Mois",
+          "exemple": "FÉVRIER 2027",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        },
+        {
+          "id": "infos",
+          "type": "texte",
+          "calque": "INFOS",
+          "cadre": "INFOS_ZONE",
+          "libelle": "Infos pratiques",
+          "exemple": "HÉBERGEMENT & REPAS INCLUS",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "centre",
+          "tailleMin": 8
+        },
+        {
+          "id": "mention",
+          "type": "texte",
+          "calque": "MENTION",
+          "cadre": "MENTION_ZONE",
+          "libelle": "Mention",
+          "exemple": "PLACES LIMITÉES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Orateurs",
+      "champs": [
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur 1",
+          "exemple": "RÉV. DANIEL MBAYE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        },
+        {
+          "id": "orateur_2",
+          "type": "texte",
+          "calque": "ORATEUR_2",
+          "cadre": "ORATEUR_2_ZONE",
+          "libelle": "Orateur 2",
+          "exemple": "PAST. RUTH YAKITÉ",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Lieu",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu et contact",
+          "exemple": "Centre de retraite, route de l’Église · Bangui · Inscriptions : +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photos et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo orateur 1",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "photo_2",
+          "type": "image",
+          "calque": "PHOTO_2",
+          "libelle": "Photo orateur 2",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_2"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}
