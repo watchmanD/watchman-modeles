@@ -1,7 +1,67 @@
 {
-  "mis_a_jour": "2026-11-29T13:42:23.595Z",
-  "total": 32,
+  "mis_a_jour": "2026-11-30T04:52:34.986Z",
+  "total": 37,
   "modeles": [
+    {
+      "id": "seminaire-leaders",
+      "nom": "Séminaire des leaders — néon",
+      "ajoute": "2026-11-30",
+      "version": "2026-11-30T04:52:22.966Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/seminaire-leaders/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "pentecote-feu",
+      "nom": "Pentecôte — Langues de feu",
+      "ajoute": "2026-11-30",
+      "version": "2026-11-30T04:52:22.966Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/pentecote-feu/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "hommage-memoire",
+      "nom": "Culte d’hommage — deuil",
+      "ajoute": "2026-11-30",
+      "version": "2026-11-30T04:52:22.966Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/hommage-memoire/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "dedicace-enfants",
+      "nom": "Dédicace des enfants",
+      "ajoute": "2026-11-30",
+      "version": "2026-11-30T04:52:22.966Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/dedicace-enfants/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "consecration-appeles",
+      "nom": "Culte de consécration — Appelés",
+      "ajoute": "2026-11-30",
+      "version": "2026-11-30T04:52:22.966Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/consecration-appeles/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
     {
       "id": "retraite-montagne",
       "nom": "Retraite spirituelle",

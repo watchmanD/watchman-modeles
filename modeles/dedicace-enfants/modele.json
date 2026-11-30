@@ -1,0 +1,289 @@
+{
+  "id": "dedicace-enfants",
+  "nom": "Dédicace des enfants",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-30",
+  "serie": "2026-11-30-a",
+  "version": "2026-11-30T04:52:22.966Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "KaushanScript-Regular",
+    "Anton-Regular",
+    "Montserrat-Black",
+    "PlayfairDisplay-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "MENTION",
+        "LIEU",
+        "CONTACT"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent": [
+        "LUEUR_COIN",
+        "BULLE_1",
+        "CARTE"
+      ],
+      "accent2": [
+        "LUEUR_DROITE",
+        "BULLE_3",
+        "SURTITRE"
+      ],
+      "texte": [
+        "BULLE_2",
+        "EGLISE",
+        "TITRE",
+        "PILULE",
+        "VERSET",
+        "VAGUE"
+      ],
+      "sur": [
+        "JOUR",
+        "DATES",
+        "SEPARATEUR",
+        "HEURE"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Aube rose",
+        "fond": "#2a0b3d",
+        "fond2": "#ff7a59",
+        "accent": "#ffd23f",
+        "accent2": "#ffe6f0",
+        "texte": "#ffffff",
+        "texte2": "#ffe2da",
+        "sur": "#2a0b3d"
+      },
+      {
+        "nom": "Turquoise",
+        "fond": "#00303a",
+        "fond2": "#00e0c6",
+        "accent": "#ff3d7f",
+        "accent2": "#fff27a",
+        "texte": "#ffffff",
+        "texte2": "#d9fff9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Fuchsia",
+        "fond": "#6a0033",
+        "fond2": "#ff4f9a",
+        "accent": "#ffe066",
+        "accent2": "#ffd9ea",
+        "texte": "#ffffff",
+        "texte2": "#ffe0ee",
+        "sur": "#6a0033"
+      },
+      {
+        "nom": "Océan",
+        "fond": "#001a3a",
+        "fond2": "#00a8ff",
+        "accent": "#ffd400",
+        "accent2": "#7ff3ff",
+        "texte": "#ffffff",
+        "texte2": "#d6f4ff",
+        "sur": "#001a3a"
+      },
+      {
+        "nom": "Soleil",
+        "fond": "#5a1d00",
+        "fond2": "#ffc400",
+        "accent": "#e4002b",
+        "accent2": "#fff5b8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Dédicace des",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 34
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (derrière la famille)",
+          "exemple": "ENFANTS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 79
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Laissez venir à moi les petits enfants » Marc 10.14",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Date et heure",
+      "champs": [
+        {
+          "id": "jour",
+          "type": "texte",
+          "calque": "JOUR",
+          "cadre": "JOUR_ZONE",
+          "libelle": "Jour",
+          "exemple": "DIMANCHE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 13
+        },
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date",
+          "exemple": "14 MARS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 35
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "10H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 15
+        },
+        {
+          "id": "mention",
+          "type": "texte",
+          "calque": "MENTION",
+          "cadre": "MENTION_ZONE",
+          "libelle": "Mention",
+          "exemple": "FAMILLES INVITÉES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Lieu et contact",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "SALLE PRINCIPALE, AVENUE DE L’ÉGLISE · BANGUI",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "Inscription des enfants : +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de famille",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

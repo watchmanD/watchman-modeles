@@ -1,0 +1,336 @@
+{
+  "id": "seminaire-leaders",
+  "nom": "Séminaire des leaders — néon",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-11-30",
+  "serie": "2026-11-30-a",
+  "version": "2026-11-30T04:52:22.966Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "KaushanScript-Regular",
+    "Anton-Regular",
+    "Montserrat-Black"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "THEME_2",
+        "LIEU"
+      ],
+      "fond2": [
+        "LUEUR",
+        "CONTACT"
+      ],
+      "accent2": [
+        "LUEUR_BAS",
+        "SURTITRE",
+        "PILULE_3",
+        "ORATEUR_TITRE"
+      ],
+      "accent": [
+        "LUEUR_HAUT",
+        "NEON",
+        "PILULE_1",
+        "MOIS",
+        "BLOC_1"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "PILULE_2",
+        "THEME_3",
+        "DATES",
+        "ORATEUR_1",
+        "BLOC_2"
+      ],
+      "sur": [
+        "THEME_1",
+        "MENTION"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Néon cyan",
+        "fond": "#050018",
+        "fond2": "#7a2cff",
+        "accent": "#00f0ff",
+        "accent2": "#ff2fd0",
+        "texte": "#ffffff",
+        "texte2": "#e0dcff",
+        "sur": "#050018"
+      },
+      {
+        "nom": "Bleu électrique",
+        "fond": "#03104d",
+        "fond2": "#18a0ff",
+        "accent": "#ff5a1f",
+        "accent2": "#00e5ff",
+        "texte": "#ffffff",
+        "texte2": "#d2ecff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Vert vif",
+        "fond": "#002a1c",
+        "fond2": "#00d68f",
+        "accent": "#ff6b00",
+        "accent2": "#b4ff4c",
+        "texte": "#ffffff",
+        "texte2": "#d6ffe9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Pourpre",
+        "fond": "#2a0030",
+        "fond2": "#ff2f92",
+        "accent": "#ffcf00",
+        "accent2": "#ff9de0",
+        "texte": "#ffffff",
+        "texte2": "#ffe0f4",
+        "sur": "#2a0030"
+      },
+      {
+        "nom": "Lagon",
+        "fond": "#002b45",
+        "fond2": "#00c2ff",
+        "accent": "#ff8a00",
+        "accent2": "#c6ffef",
+        "texte": "#ffffff",
+        "texte2": "#d4f5ff",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit néon)",
+          "exemple": "Séminaire des",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 32
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (derrière l’orateur)",
+          "exemple": "LEADERS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 89
+        }
+      ]
+    },
+    {
+      "titre": "Thèmes",
+      "champs": [
+        {
+          "id": "theme_1",
+          "type": "texte",
+          "calque": "THEME_1",
+          "cadre": "THEME_1_ZONE",
+          "libelle": "Thème 1",
+          "exemple": "VISION",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        },
+        {
+          "id": "theme_2",
+          "type": "texte",
+          "calque": "THEME_2",
+          "cadre": "THEME_2_ZONE",
+          "libelle": "Thème 2",
+          "exemple": "CARACTÈRE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        },
+        {
+          "id": "theme_3",
+          "type": "texte",
+          "calque": "THEME_3",
+          "cadre": "THEME_3_ZONE",
+          "libelle": "Thème 3",
+          "exemple": "INFLUENCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Dates",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Jours",
+          "exemple": "5 › 7",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 42
+        },
+        {
+          "id": "mois",
+          "type": "texte",
+          "calque": "MOIS",
+          "cadre": "MOIS_ZONE",
+          "libelle": "Mois et heure",
+          "exemple": "FÉVRIER 2027 · 15H",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 11
+        },
+        {
+          "id": "mention",
+          "type": "texte",
+          "calque": "MENTION",
+          "cadre": "MENTION_ZONE",
+          "libelle": "Mention",
+          "exemple": "ENTRÉE GRATUITE",
+          "majuscules": true,
+          "multiligne": true,
+          "alignement": "centre",
+          "tailleMin": 22
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_titre",
+          "type": "texte",
+          "calque": "ORATEUR_TITRE",
+          "cadre": "ORATEUR_TITRE_ZONE",
+          "libelle": "Titre de l’orateur",
+          "exemple": "Formateur",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 20
+        },
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "DR. SAMUEL OUAMBA",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Lieu et contact",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "centre",
+          "tailleMin": 10
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "INFOS : +236 00 00 00 00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}
