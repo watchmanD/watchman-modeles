@@ -1,0 +1,316 @@
+{
+  "id": "culte-etudiants",
+  "nom": "Culte de bénédiction des étudiants",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-12-01",
+  "serie": "2026-12-01-a",
+  "version": "2026-12-01T04:51:58.428Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "KaushanScript-Regular",
+    "Anton-Regular",
+    "Montserrat-Black",
+    "PlayfairDisplay-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "MENTION",
+        "LIEU"
+      ],
+      "fond2": [
+        "LUEUR",
+        "CONTACT"
+      ],
+      "accent2": [
+        "LUEUR_BAS",
+        "SURTITRE",
+        "ORATEUR_TITRE"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "VERSET",
+        "PILULE",
+        "ORATEUR_1",
+        "BANDE"
+      ],
+      "accent": [
+        "CARTE",
+        "FILET"
+      ],
+      "sur": [
+        "JOUR",
+        "DATES",
+        "MOIS"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Océan",
+        "fond": "#001a3a",
+        "fond2": "#00a8ff",
+        "accent": "#ffd400",
+        "accent2": "#7ff3ff",
+        "texte": "#ffffff",
+        "texte2": "#d6f4ff",
+        "sur": "#001a3a"
+      },
+      {
+        "nom": "Lagon",
+        "fond": "#002b45",
+        "fond2": "#00c2ff",
+        "accent": "#ff8a00",
+        "accent2": "#c6ffef",
+        "texte": "#ffffff",
+        "texte2": "#d4f5ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Néon cyan",
+        "fond": "#050018",
+        "fond2": "#7a2cff",
+        "accent": "#00f0ff",
+        "accent2": "#ff2fd0",
+        "texte": "#ffffff",
+        "texte2": "#e0dcff",
+        "sur": "#050018"
+      },
+      {
+        "nom": "Vert vif",
+        "fond": "#002a1c",
+        "fond2": "#00d68f",
+        "accent": "#ff6b00",
+        "accent2": "#b4ff4c",
+        "texte": "#ffffff",
+        "texte2": "#d6ffe9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Bleu électrique",
+        "fond": "#03104d",
+        "fond2": "#18a0ff",
+        "accent": "#ff5a1f",
+        "accent2": "#00e5ff",
+        "texte": "#ffffff",
+        "texte2": "#d2ecff",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Culte de bénédiction des",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 24
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (derrière l’orateur)",
+          "exemple": "ÉTUDIANTS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 72
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Dieu leur donna de la science et de l’intelligence » Daniel 1.17",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "droite",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Date",
+      "champs": [
+        {
+          "id": "jour",
+          "type": "texte",
+          "calque": "JOUR",
+          "cadre": "JOUR_ZONE",
+          "libelle": "Jour",
+          "exemple": "DIMANCHE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        },
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date",
+          "exemple": "10",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 53
+        },
+        {
+          "id": "mois",
+          "type": "texte",
+          "calque": "MOIS",
+          "cadre": "MOIS_ZONE",
+          "libelle": "Mois et heure",
+          "exemple": "JANVIER · 10H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "mention",
+          "type": "texte",
+          "calque": "MENTION",
+          "cadre": "MENTION_ZONE",
+          "libelle": "Mention",
+          "exemple": "APPORTEZ VOS CAHIERS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_titre",
+          "type": "texte",
+          "calque": "ORATEUR_TITRE",
+          "cadre": "ORATEUR_TITRE_ZONE",
+          "libelle": "Titre de l’orateur",
+          "exemple": "Prédicateur",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 20
+        },
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "PAST. JOËL GBAZA",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Lieu et contact",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "SALLE PRINCIPALE, AVENUE DE L’ÉGLISE · BANGUI",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "Collégiens, lycéens et universitaires · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

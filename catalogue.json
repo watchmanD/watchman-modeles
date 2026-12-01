@@ -1,7 +1,67 @@
 {
-  "mis_a_jour": "2026-11-30T04:52:34.986Z",
-  "total": 37,
+  "mis_a_jour": "2026-12-01T04:52:10.674Z",
+  "total": 42,
   "modeles": [
+    {
+      "id": "priere-nation",
+      "nom": "Nuit de prière pour la nation",
+      "ajoute": "2026-12-01",
+      "version": "2026-12-01T04:51:58.428Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/priere-nation/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "noel-cantiques",
+      "nom": "Nuit des cantiques de Noël",
+      "ajoute": "2026-12-01",
+      "version": "2026-12-01T04:51:58.428Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/noel-cantiques/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "jeune-21-jours",
+      "nom": "Jeûne et prière — 21 jours",
+      "ajoute": "2026-12-01",
+      "version": "2026-12-01T04:51:58.428Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/jeune-21-jours/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "culte-etudiants",
+      "nom": "Culte de bénédiction des étudiants",
+      "ajoute": "2026-12-01",
+      "version": "2026-12-01T04:51:58.428Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/culte-etudiants/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "couples-heureux",
+      "nom": "Conférence des couples",
+      "ajoute": "2026-12-01",
+      "version": "2026-12-01T04:51:58.428Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/couples-heureux/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
     {
       "id": "seminaire-leaders",
       "nom": "Séminaire des leaders — néon",

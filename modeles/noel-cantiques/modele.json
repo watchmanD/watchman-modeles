@@ -1,0 +1,277 @@
+{
+  "id": "noel-cantiques",
+  "nom": "Nuit des cantiques de Noël",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-12-01",
+  "serie": "2026-12-01-a",
+  "version": "2026-12-01T04:51:58.428Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "KaushanScript-Regular",
+    "Anton-Regular",
+    "Montserrat-Black",
+    "PlayfairDisplay-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent": [
+        "LUEUR_HAUT",
+        "PILULE",
+        "BANDE"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "ORATEUR_1",
+        "LIEU"
+      ],
+      "accent2": [
+        "SURTITRE",
+        "ORATEUR_TITRE"
+      ],
+      "sur": [
+        "TITRE_2",
+        "DATES"
+      ],
+      "texte2": [
+        "MENTION"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Sapin et rouge",
+        "fond": "#00200f",
+        "fond2": "#12b552",
+        "accent": "#e8102e",
+        "accent2": "#fff3c4",
+        "texte": "#ffffff",
+        "texte2": "#dcffe8",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Rouge braise",
+        "fond": "#3a0000",
+        "fond2": "#ff2d2d",
+        "accent": "#ffd000",
+        "accent2": "#ff8a00",
+        "texte": "#ffffff",
+        "texte2": "#ffe0d6",
+        "sur": "#2a0000"
+      },
+      {
+        "nom": "Bleu nuit",
+        "fond": "#00061a",
+        "fond2": "#2e7bff",
+        "accent": "#ff2e63",
+        "accent2": "#a8d8ff",
+        "texte": "#ffffff",
+        "texte2": "#d6e6ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Bordeaux et or",
+        "fond": "#2b0710",
+        "fond2": "#c8283c",
+        "accent": "#f5c542",
+        "accent2": "#ffd9a8",
+        "texte": "#ffffff",
+        "texte2": "#f6dcdc",
+        "sur": "#2b0710"
+      },
+      {
+        "nom": "Or",
+        "fond": "#1a1200",
+        "fond2": "#ffb000",
+        "accent": "#b30000",
+        "accent2": "#fff1a8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Nuit des",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 35
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (derrière la chorale)",
+          "exemple": "CANTIQUES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 67
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Sous-titre",
+          "exemple": "DE NOËL",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 13
+        }
+      ]
+    },
+    {
+      "titre": "Chorale",
+      "champs": [
+        {
+          "id": "orateur_titre",
+          "type": "texte",
+          "calque": "ORATEUR_TITRE",
+          "cadre": "ORATEUR_TITRE_ZONE",
+          "libelle": "Mention (manuscrit)",
+          "exemple": "avec la chorale",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 20
+        },
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Chorale",
+          "exemple": "VOIX DE SION",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 15
+        }
+      ]
+    },
+    {
+      "titre": "Date et programme",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date et heure",
+          "exemple": "JEUDI 24 DÉCEMBRE · 19H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 24
+        },
+        {
+          "id": "mention",
+          "type": "texte",
+          "calque": "MENTION",
+          "cadre": "MENTION_ZONE",
+          "libelle": "Programme",
+          "exemple": "Cantiques · Crèche vivante · Partage fraternel",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Lieu",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de la chorale",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "couples-heureux",
+  "nom": "Conférence des couples",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-12-01",
+  "serie": "2026-12-01-a",
+  "version": "2026-12-01T04:51:58.428Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "KaushanScript-Regular",
+    "Anton-Regular",
+    "Montserrat-Black"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "THEME"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent2": [
+        "LUEUR_COIN",
+        "SURTITRE",
+        "ORATEUR_TITRE",
+        "FILET"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "PILULE",
+        "ORATEUR_1"
+      ],
+      "accent": [
+        "TITRE_2",
+        "CARTE",
+        "BANDE"
+      ],
+      "sur": [
+        "JOUR",
+        "DATES",
+        "HEURE",
+        "LIEU",
+        "CONTACT"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Fuchsia",
+        "fond": "#6a0033",
+        "fond2": "#ff4f9a",
+        "accent": "#ffe066",
+        "accent2": "#ffd9ea",
+        "texte": "#ffffff",
+        "texte2": "#ffe0ee",
+        "sur": "#6a0033"
+      },
+      {
+        "nom": "Pourpre",
+        "fond": "#2a0030",
+        "fond2": "#ff2f92",
+        "accent": "#ffcf00",
+        "accent2": "#ff9de0",
+        "texte": "#ffffff",
+        "texte2": "#ffe0f4",
+        "sur": "#2a0030"
+      },
+      {
+        "nom": "Champagne",
+        "fond": "#3a1a14",
+        "fond2": "#e8a06b",
+        "accent": "#ffffff",
+        "accent2": "#ffe3c2",
+        "texte": "#ffffff",
+        "texte2": "#ffeede",
+        "sur": "#3a1a14"
+      },
+      {
+        "nom": "Bordeaux et or",
+        "fond": "#2b0710",
+        "fond2": "#c8283c",
+        "accent": "#f5c542",
+        "accent2": "#ffd9a8",
+        "texte": "#ffffff",
+        "texte2": "#f6dcdc",
+        "sur": "#2b0710"
+      },
+      {
+        "nom": "Aube rose",
+        "fond": "#2a0b3d",
+        "fond2": "#ff7a59",
+        "accent": "#ffd23f",
+        "accent2": "#ffe6f0",
+        "texte": "#ffffff",
+        "texte2": "#ffe2da",
+        "sur": "#2a0b3d"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Conférence des",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 31
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (devant le couple)",
+          "exemple": "COUPLES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 75
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Sous-titre (manuscrit)",
+          "exemple": "heureux",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 36
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème",
+          "exemple": "BÂTIR UN FOYER SOLIDE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Date et heure",
+      "champs": [
+        {
+          "id": "jour",
+          "type": "texte",
+          "calque": "JOUR",
+          "cadre": "JOUR_ZONE",
+          "libelle": "Jour",
+          "exemple": "SAMEDI",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 12
+        },
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date",
+          "exemple": "13 FÉV.",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 35
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "16H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 13
+        }
+      ]
+    },
+    {
+      "titre": "Orateurs",
+      "champs": [
+        {
+          "id": "orateur_titre",
+          "type": "texte",
+          "calque": "ORATEUR_TITRE",
+          "cadre": "ORATEUR_TITRE_ZONE",
+          "libelle": "Titre des orateurs",
+          "exemple": "Couple pastoral",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 19
+        },
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateurs",
+          "exemple": "PAST. DAVID & RUTH KOSSI",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Lieu et contact",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "SALLE PRINCIPALE, AVENUE DE L’ÉGLISE · BANGUI",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "contact",
+          "type": "texte",
+          "calque": "CONTACT",
+          "cadre": "CONTACT_ZONE",
+          "libelle": "Contact",
+          "exemple": "Dîner en amoureux · Inscription : +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo du couple",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}
