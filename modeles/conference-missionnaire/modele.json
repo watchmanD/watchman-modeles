@@ -1,0 +1,266 @@
+{
+  "id": "conference-missionnaire",
+  "nom": "Conférence missionnaire — Nations",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-12-02",
+  "serie": "2026-12-02-a",
+  "version": "2026-12-02T04:51:31.970Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "Montserrat-Black",
+    "KaushanScript-Regular",
+    "Anton-Regular",
+    "PlayfairDisplay-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "DATES"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent2": [
+        "LUEUR_HAUT",
+        "GLOBE",
+        "GLOBE_ANNEAU",
+        "TITRE_A"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "BANDE",
+        "LIEU"
+      ],
+      "accent": [
+        "SURTITRE",
+        "PILULE"
+      ],
+      "sur": [
+        "ORATEURS"
+      ],
+      "texte2": [
+        "VERSET"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Océan",
+        "fond": "#001a3a",
+        "fond2": "#00a8ff",
+        "accent": "#ffd400",
+        "accent2": "#7ff3ff",
+        "texte": "#ffffff",
+        "texte2": "#d6f4ff",
+        "sur": "#001a3a"
+      },
+      {
+        "nom": "Bleu nuit",
+        "fond": "#00061a",
+        "fond2": "#2e7bff",
+        "accent": "#ff2e63",
+        "accent2": "#a8d8ff",
+        "texte": "#ffffff",
+        "texte2": "#d6e6ff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Turquoise",
+        "fond": "#00303a",
+        "fond2": "#00e0c6",
+        "accent": "#ff3d7f",
+        "accent2": "#fff27a",
+        "texte": "#ffffff",
+        "texte2": "#d9fff9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Terre ocre",
+        "fond": "#2b0f00",
+        "fond2": "#e0662a",
+        "accent": "#ffd23f",
+        "accent2": "#ffc79a",
+        "texte": "#ffffff",
+        "texte2": "#ffe4cf",
+        "sur": "#2b0f00"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Type d’événement",
+          "exemple": "CONFÉRENCE MISSIONNAIRE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "titre_a",
+          "type": "texte",
+          "calque": "TITRE_A",
+          "cadre": "TITRE_A_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Atteindre les",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 32
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre principal",
+          "exemple": "NATIONS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 84
+        }
+      ]
+    },
+    {
+      "titre": "Orateurs",
+      "champs": [
+        {
+          "id": "orateurs",
+          "type": "texte",
+          "calque": "ORATEURS",
+          "cadre": "ORATEURS_ZONE",
+          "libelle": "Orateurs",
+          "exemple": "MISSIONNAIRES DE 3 PAYS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Dates et verset",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "22 · 23 · 24 JANVIER — 17H",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 23
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Allez, faites de toutes les nations des disciples » — Matthieu 28.19",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Lieu",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo des orateurs",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

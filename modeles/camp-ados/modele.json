@@ -1,0 +1,306 @@
+{
+  "id": "camp-ados",
+  "nom": "Camp des ados",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-12-02",
+  "serie": "2026-12-02-a",
+  "version": "2026-12-02T04:51:31.970Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "Anton-Regular",
+    "KaushanScript-Regular",
+    "Montserrat-Black",
+    "Montserrat-Medium"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "DATES"
+      ],
+      "fond2": [
+        "LUEUR",
+        "CARTE_2"
+      ],
+      "accent2": [
+        "LUEUR_GAUCHE",
+        "TITRE_2",
+        "ROLE_1",
+        "ROLE_2"
+      ],
+      "accent": [
+        "LUEUR_DROITE",
+        "PILULE"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "CARTE_1",
+        "AGE",
+        "MENTION"
+      ],
+      "sur": [
+        "SLOGAN"
+      ],
+      "texte2": [
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Néon cyan",
+        "fond": "#050018",
+        "fond2": "#7a2cff",
+        "accent": "#00f0ff",
+        "accent2": "#ff2fd0",
+        "texte": "#ffffff",
+        "texte2": "#e0dcff",
+        "sur": "#050018"
+      },
+      {
+        "nom": "Turquoise",
+        "fond": "#00303a",
+        "fond2": "#00e0c6",
+        "accent": "#ff3d7f",
+        "accent2": "#fff27a",
+        "texte": "#ffffff",
+        "texte2": "#d9fff9",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Citron vert",
+        "fond": "#06230a",
+        "fond2": "#38c400",
+        "accent": "#ff2fa0",
+        "accent2": "#e9ff5a",
+        "texte": "#ffffff",
+        "texte2": "#e6ffd4",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Pourpre",
+        "fond": "#2a0030",
+        "fond2": "#ff2f92",
+        "accent": "#ffcf00",
+        "accent2": "#ff9de0",
+        "texte": "#ffffff",
+        "texte2": "#ffe0f4",
+        "sur": "#2a0030"
+      },
+      {
+        "nom": "Flamme",
+        "fond": "#8a0b00",
+        "fond2": "#ff8a00",
+        "accent": "#ffd23f",
+        "accent2": "#ffe9c7",
+        "texte": "#ffffff",
+        "texte2": "#ffe2cf",
+        "sur": "#5a0d00"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (devant les moniteurs)",
+          "exemple": "CAMP",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 102
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Sous-titre (manuscrit)",
+          "exemple": "des ados",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 42
+        },
+        {
+          "id": "slogan",
+          "type": "texte",
+          "calque": "SLOGAN",
+          "cadre": "SLOGAN_ZONE",
+          "libelle": "Slogan",
+          "exemple": "5 JOURS DE FEU ET DE FUN",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Moniteurs",
+      "champs": [
+        {
+          "id": "role_1",
+          "type": "texte",
+          "calque": "ROLE_1",
+          "cadre": "ROLE_1_ZONE",
+          "libelle": "Moniteur 1",
+          "exemple": "Frère Kévin",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 16
+        },
+        {
+          "id": "role_2",
+          "type": "texte",
+          "calque": "ROLE_2",
+          "cadre": "ROLE_2_ZONE",
+          "libelle": "Moniteur 2",
+          "exemple": "Sœur Naomi",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 16
+        }
+      ]
+    },
+    {
+      "titre": "Dates et public",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Dates",
+          "exemple": "26 → 30 DÉC.",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 23
+        },
+        {
+          "id": "age",
+          "type": "texte",
+          "calque": "AGE",
+          "cadre": "AGE_ZONE",
+          "libelle": "Public",
+          "exemple": "12 – 17 ANS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 23
+        },
+        {
+          "id": "mention",
+          "type": "texte",
+          "calque": "MENTION",
+          "cadre": "MENTION_ZONE",
+          "libelle": "Activités",
+          "exemple": "Louange · Jeux · Enseignements · Feu de camp",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 10
+        }
+      ]
+    },
+    {
+      "titre": "Lieu",
+      "champs": [
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu et contact",
+          "exemple": "Centre de retraite, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Photos et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo moniteur 1 (gauche)",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "photo_2",
+          "type": "image",
+          "calque": "PHOTO_2",
+          "libelle": "Photo moniteur 2 (droite)",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_2"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

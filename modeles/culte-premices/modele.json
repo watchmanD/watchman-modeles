@@ -1,0 +1,291 @@
+{
+  "id": "culte-premices",
+  "nom": "Culte des prémices — Nouvel An",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-12-02",
+  "serie": "2026-12-02-a",
+  "version": "2026-12-02T04:51:31.970Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "KaushanScript-Regular",
+    "Anton-Regular",
+    "Montserrat-Black",
+    "PlayfairDisplay-Italic"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent2": [
+        "LUEUR_BAS",
+        "SURTITRE",
+        "ORATEUR_TITRE",
+        "FILET"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "ANNEE",
+        "ORATEUR_1"
+      ],
+      "accent": [
+        "PILULE",
+        "BANDE"
+      ],
+      "sur": [
+        "THEME",
+        "DATES",
+        "LIEU"
+      ],
+      "texte2": [
+        "VERSET"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Or",
+        "fond": "#1a1200",
+        "fond2": "#ffb000",
+        "accent": "#b30000",
+        "accent2": "#fff1a8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Aube rose",
+        "fond": "#2a0b3d",
+        "fond2": "#ff7a59",
+        "accent": "#ffd23f",
+        "accent2": "#ffe6f0",
+        "texte": "#ffffff",
+        "texte2": "#ffe2da",
+        "sur": "#2a0b3d"
+      },
+      {
+        "nom": "Soleil",
+        "fond": "#5a1d00",
+        "fond2": "#ffc400",
+        "accent": "#e4002b",
+        "accent2": "#fff5b8",
+        "texte": "#ffffff",
+        "texte2": "#fff0cc",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Bleu électrique",
+        "fond": "#03104d",
+        "fond2": "#18a0ff",
+        "accent": "#ff5a1f",
+        "accent2": "#00e5ff",
+        "texte": "#ffffff",
+        "texte2": "#d2ecff",
+        "sur": "#ffffff"
+      },
+      {
+        "nom": "Violet néon",
+        "fond": "#1b0642",
+        "fond2": "#b44cff",
+        "accent": "#ffb000",
+        "accent2": "#ff5cd6",
+        "texte": "#ffffff",
+        "texte2": "#efdfff",
+        "sur": "#1b0642"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (manuscrit)",
+          "exemple": "Culte des",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 34
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre (derrière l’orateur)",
+          "exemple": "PRÉMICES",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 75
+        },
+        {
+          "id": "annee",
+          "type": "texte",
+          "calque": "ANNEE",
+          "cadre": "ANNEE_ZONE",
+          "libelle": "Année",
+          "exemple": "2027",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 81
+        },
+        {
+          "id": "theme",
+          "type": "texte",
+          "calque": "THEME",
+          "cadre": "THEME_ZONE",
+          "libelle": "Thème",
+          "exemple": "À DIEU LE PREMIER FRUIT",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Verset",
+      "champs": [
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Honore l’Éternel avec les prémices de tout ton revenu » Proverbes 3.9",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "gauche",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_titre",
+          "type": "texte",
+          "calque": "ORATEUR_TITRE",
+          "cadre": "ORATEUR_TITRE_ZONE",
+          "libelle": "Titre de l’orateur",
+          "exemple": "Prédicateur",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 19
+        },
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "RÉV. SAMUEL DOKO",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Date et lieu",
+      "champs": [
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date et heure",
+          "exemple": "DIMANCHE 3 JANVIER · 09H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 23
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}

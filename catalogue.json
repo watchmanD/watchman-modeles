@@ -1,7 +1,67 @@
 {
-  "mis_a_jour": "2026-12-01T04:52:10.674Z",
-  "total": 42,
+  "mis_a_jour": "2026-12-02T04:51:41.264Z",
+  "total": 47,
   "modeles": [
+    {
+      "id": "sainte-cene",
+      "nom": "Culte de sainte cène",
+      "ajoute": "2026-12-02",
+      "version": "2026-12-02T04:51:31.970Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/sainte-cene/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "finances-bibliques",
+      "nom": "Séminaire — Finances selon Dieu",
+      "ajoute": "2026-12-02",
+      "version": "2026-12-02T04:51:31.970Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/finances-bibliques/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "culte-premices",
+      "nom": "Culte des prémices — Nouvel An",
+      "ajoute": "2026-12-02",
+      "version": "2026-12-02T04:51:31.970Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/culte-premices/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "conference-missionnaire",
+      "nom": "Conférence missionnaire — Nations",
+      "ajoute": "2026-12-02",
+      "version": "2026-12-02T04:51:31.970Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/conference-missionnaire/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
+    {
+      "id": "camp-ados",
+      "nom": "Camp des ados",
+      "ajoute": "2026-12-02",
+      "version": "2026-12-02T04:51:31.970Z",
+      "base": "https://raw.githubusercontent.com/watchmanD/watchman-modeles/main/modeles/camp-ados/",
+      "fichiers": [
+        "modele.json",
+        "modele.psd",
+        "apercu.jpg"
+      ]
+    },
     {
       "id": "priere-nation",
       "nom": "Nuit de prière pour la nation",

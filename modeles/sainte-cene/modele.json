@@ -1,0 +1,318 @@
+{
+  "id": "sainte-cene",
+  "nom": "Culte de sainte cène",
+  "auteur": "Watchman Studio",
+  "ajoute": "2026-12-02",
+  "serie": "2026-12-02-a",
+  "version": "2026-12-02T04:51:31.970Z",
+  "format": "1080 × 1350 px",
+  "psd": "modele.psd",
+  "apercu": "apercu.jpg",
+  "polices": [
+    "Montserrat-Bold",
+    "GreatVibes-Regular",
+    "Anton-Regular",
+    "PlayfairDisplay-Italic",
+    "Montserrat-Black",
+    "KaushanScript-Regular"
+  ],
+  "couleurs": {
+    "roles": {
+      "fond": [
+        "FOND",
+        "JOUR",
+        "HEURE"
+      ],
+      "fond2": [
+        "LUEUR"
+      ],
+      "accent": [
+        "LUEUR_DROITE",
+        "TITRE_2",
+        "DATES",
+        "BANDE"
+      ],
+      "texte": [
+        "EGLISE",
+        "TITRE",
+        "VERSET",
+        "CARTE",
+        "ORATEUR_1"
+      ],
+      "accent2": [
+        "SURTITRE",
+        "SEPARATEUR",
+        "ORATEUR_TITRE",
+        "FILET"
+      ],
+      "sur": [
+        "MENTION",
+        "POINT_LIEU",
+        "LIEU"
+      ]
+    },
+    "palettes": [
+      {
+        "nom": "Bordeaux et or",
+        "fond": "#2b0710",
+        "fond2": "#c8283c",
+        "accent": "#f5c542",
+        "accent2": "#ffd9a8",
+        "texte": "#ffffff",
+        "texte2": "#f6dcdc",
+        "sur": "#2b0710"
+      },
+      {
+        "nom": "Pourpre royal",
+        "fond": "#1c0430",
+        "fond2": "#8a2be2",
+        "accent": "#ffcc33",
+        "accent2": "#ffe6a8",
+        "texte": "#ffffff",
+        "texte2": "#eedcff",
+        "sur": "#1c0430"
+      },
+      {
+        "nom": "Marine et or",
+        "fond": "#020c2a",
+        "fond2": "#2d5fd0",
+        "accent": "#f2b632",
+        "accent2": "#ffe3a1",
+        "texte": "#ffffff",
+        "texte2": "#d8e4ff",
+        "sur": "#020c2a"
+      },
+      {
+        "nom": "Braise",
+        "fond": "#1a0300",
+        "fond2": "#e03a00",
+        "accent": "#ffd000",
+        "accent2": "#ffb37a",
+        "texte": "#ffffff",
+        "texte2": "#ffe0cc",
+        "sur": "#1a0300"
+      },
+      {
+        "nom": "Émeraude et or",
+        "fond": "#001f18",
+        "fond2": "#0fb87a",
+        "accent": "#ffc83a",
+        "accent2": "#9dffd8",
+        "texte": "#ffffff",
+        "texte2": "#d4fff0",
+        "sur": "#2a1a00"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "titre": "Couleurs",
+      "champs": [
+        {
+          "id": "palette",
+          "type": "palette",
+          "libelle": "Choisissez les couleurs"
+        }
+      ]
+    },
+    {
+      "titre": "Église",
+      "champs": [
+        {
+          "id": "eglise",
+          "type": "texte",
+          "calque": "EGLISE",
+          "cadre": "EGLISE_ZONE",
+          "libelle": "Nom de l'église",
+          "exemple": "MINISTÈRE DE LA GRÂCE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 8
+        }
+      ]
+    },
+    {
+      "titre": "Titre",
+      "champs": [
+        {
+          "id": "surtitre",
+          "type": "texte",
+          "calque": "SURTITRE",
+          "cadre": "SURTITRE_ZONE",
+          "libelle": "Petit titre (élégant)",
+          "exemple": "Culte de",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 39
+        },
+        {
+          "id": "titre",
+          "type": "texte",
+          "calque": "TITRE",
+          "cadre": "TITRE_ZONE",
+          "libelle": "Titre ligne 1",
+          "exemple": "SAINTE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 59
+        },
+        {
+          "id": "titre_2",
+          "type": "texte",
+          "calque": "TITRE_2",
+          "cadre": "TITRE_2_ZONE",
+          "libelle": "Titre ligne 2",
+          "exemple": "CÈNE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "droite",
+          "tailleMin": 88
+        },
+        {
+          "id": "verset",
+          "type": "texte",
+          "calque": "VERSET",
+          "cadre": "VERSET_ZONE",
+          "libelle": "Verset",
+          "exemple": "« Faites ceci en mémoire de moi » Luc 22.19",
+          "majuscules": false,
+          "multiligne": true,
+          "alignement": "droite",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Date et heure",
+      "champs": [
+        {
+          "id": "jour",
+          "type": "texte",
+          "calque": "JOUR",
+          "cadre": "JOUR_ZONE",
+          "libelle": "Jour",
+          "exemple": "DIMANCHE",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "dates",
+          "type": "texte",
+          "calque": "DATES",
+          "cadre": "DATES_ZONE",
+          "libelle": "Date",
+          "exemple": "7 FÉV.",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 34
+        },
+        {
+          "id": "heure",
+          "type": "texte",
+          "calque": "HEURE",
+          "cadre": "HEURE_ZONE",
+          "libelle": "Heure",
+          "exemple": "10H00",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        }
+      ]
+    },
+    {
+      "titre": "Orateur",
+      "champs": [
+        {
+          "id": "orateur_titre",
+          "type": "texte",
+          "calque": "ORATEUR_TITRE",
+          "cadre": "ORATEUR_TITRE_ZONE",
+          "libelle": "Titre de l’orateur",
+          "exemple": "Officiant",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 19
+        },
+        {
+          "id": "orateur_1",
+          "type": "texte",
+          "calque": "ORATEUR_1",
+          "cadre": "ORATEUR_1_ZONE",
+          "libelle": "Orateur",
+          "exemple": "PAST. ÉLIE NZAPA",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "gauche",
+          "tailleMin": 12
+        }
+      ]
+    },
+    {
+      "titre": "Mention et lieu",
+      "champs": [
+        {
+          "id": "mention",
+          "type": "texte",
+          "calque": "MENTION",
+          "cadre": "MENTION_ZONE",
+          "libelle": "Mention",
+          "exemple": "PRÉPARONS NOS CŒURS · LAVEMENT DES PIEDS",
+          "majuscules": true,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 11
+        },
+        {
+          "id": "lieu",
+          "type": "texte",
+          "calque": "LIEU",
+          "cadre": "LIEU_ZONE",
+          "libelle": "Lieu",
+          "exemple": "Salle principale, avenue de l’Église · Bangui · +236 00 00 00 00",
+          "majuscules": false,
+          "multiligne": false,
+          "alignement": "centre",
+          "tailleMin": 9
+        }
+      ]
+    },
+    {
+      "titre": "Photo et logo",
+      "champs": [
+        {
+          "id": "photo_1",
+          "type": "image",
+          "calque": "PHOTO_1",
+          "libelle": "Photo de l'orateur",
+          "ajustement": "contenir",
+          "ancrage": "bas",
+          "detourer": true,
+          "masquerZone": true,
+          "masquerToujours": [
+            "EXEMPLE_PHOTO_1"
+          ],
+          "note": "Photo de la personne : le fond est retiré automatiquement."
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "calque": "LOGO",
+          "libelle": "Logo de l'église",
+          "ajustement": "contenir",
+          "masquerSiVide": true,
+          "masquerAussi": [],
+          "masquerToujours": [],
+          "marge": 0.04
+        }
+      ]
+    }
+  ]
+}
